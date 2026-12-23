@@ -46,7 +46,7 @@ const right = [
                   <div class:list={['mega__panel', { 'is-active': key === 'all' }]} data-mega-panel={key as string} role="tabpanel">
                     {(list as typeof modelsAll).map((m) => (
                       <a class="mega-car" href={`/${m.slug}/`} title={m.name}>
-                        <span class="mega-car__img"><img src={m.thumb} alt={m.name} loading="lazy" /></span>
+                        <span class="mega-car__img"><img src={m.thumb} sizes="240px" alt={m.name} loading="lazy" /></span>
                         <span class="mega-car__name">{m.name}</span>
                       </a>
                     ))}

@@ -4,7 +4,7 @@ import PageHero from '../components/PageHero.astro';
 import pages from '../data/pages.json';
 const page = pages['disclaimer'];
 ---
-<Base title="Disclaimer - Kia Bhutan">
+<Base title="Disclaimer - Kia Bhutan" description="Legal notice and terms of use for the Kia Bhutan website.">
   <PageHero title="Disclaimer" crumbs={[{ label: 'Disclaimer' }]} />
   <section class="section">
     <div class="container"><article class="prose" set:html={page.html} /></div>

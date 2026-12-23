@@ -10,7 +10,7 @@ const clip = (s: string | undefined, n: number) => {
   return t.length > n ? t.slice(0, t.lastIndexOf(' ', n)) + '…' : t;
 };
 ---
-<Base title="Kia Buzz - Kia Bhutan">
+<Base title="Kia Buzz: News and Reviews - Kia Bhutan" description="Kia news, updates and reviews from Kia Bhutan, including the Kia Seltos first drive, facelift review and size guide.">
   <PageHero title="Kia Buzz" crumbs={[{ label: 'Kia Buzz' }]} />
 
   <section class="section buzz">
@@ -18,7 +18,7 @@ const clip = (s: string | undefined, n: number) => {
       <!-- Featured story -->
       {featured && (
         <a class="buzz__feature" href={`/${featured.slug}/`} data-reveal>
-          <span class="buzz__feature-img"><img src={featured.banner ?? featured.thumb} alt="" loading="eager" /></span>
+          <span class="buzz__feature-img"><img src={featured.banner ?? featured.thumb} sizes="(max-width: 1400px) 94vw, 1320px" alt="" loading="eager" /></span>
           <span class="buzz__feature-body">
             <h2 class="buzz__feature-title">{featured.title}</h2>
             <span class="buzz__excerpt">{clip(featured.excerpt, 190)}</span>

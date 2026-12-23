@@ -1,17 +1,22 @@
 ---
-import WhatsAppChat from '../components/WhatsAppChat.astro';
+import LiveChat from '../components/LiveChat.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { site } from '../data/site';
+import { site, pagesOrigin } from '../data/site';
 import '../styles/global.css';
 import '../styles/kia.css';
 import '../styles/luxury.css';
 import '../styles/fonts.css';
 
-interface Props { title?: string; description?: string; image?: string; bodyClass?: string; transparentHeader?: boolean }
-const { title = site.title, description = site.description, image = site.ogImage, bodyClass, transparentHeader = false } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
-const ogImage = new URL(image, Astro.site ?? Astro.url).href;
+interface Props { title?: string; description?: string; image?: string; bodyClass?: string; transparentHeader?: boolean; noindex?: boolean; jsonLd?: object[] }
+const { title = site.title, description = site.description, image = site.ogImage, bodyClass, transparentHeader = false, noindex = false, jsonLd = [] } = Astro.props;
+// Canonical URLs always name the main domain, without the GitHub Pages sub-path
+const base = import.meta.env.BASE_URL.replace(/\/+$/, '');
+const path = Astro.url.pathname.slice(base.length).replace(/\/*$/, '/');
+const canonical = new URL(path, Astro.site ?? Astro.url).href;
+// Share images must load from wherever this build is hosted
+const ogImage = base ? `${pagesOrigin}${base}${image}` : new URL(image, Astro.site ?? Astro.url).href;
+const ld = (data: object) => JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c');
 ---
 <!doctype html>
 <html lang="en">
@@ -20,7 +25,7 @@ const ogImage = new URL(image, Astro.site ?? Astro.url).href;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png" />
@@ -38,6 +43,7 @@ const ogImage = new URL(image, Astro.site ?? Astro.url).href;
     <meta name="twitter:image" content={ogImage} />
     <link rel="preload" href="/fonts/KiaSignature-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/KiaSignature-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    {jsonLd.map((d) => <script is:inline type="application/ld+json" set:html={ld(d)} />)}
     <slot name="head" />
   </head>
   <body class:list={[bodyClass, { 'has-overlay-header': transparentHeader }]}>
@@ -59,7 +65,7 @@ const ogImage = new URL(image, Astro.site ?? Astro.url).href;
       <span class="lightbox__count" data-lb-count></span>
     </div>
 
-    <WhatsAppChat />
+    <LiveChat />
 
     <script>
       import '../scripts/ui';

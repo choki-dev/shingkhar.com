@@ -37,7 +37,7 @@ const nav = [
 ];
 ---
 <section class="model-hero">
-  <div class="model-hero__img"><img src={hero} alt={`Kia ${model.name}`} style={`object-position:${heroFocus[model.slug] ?? '50%'} top`} fetchpriority="high" /></div>
+  <div class="model-hero__img"><img src={hero} sizes="(max-width: 700px) max(100vw, 890px), 100vw" alt={`Kia ${model.name}`} style={`object-position:${heroFocus[model.slug] ?? '50%'} top`} fetchpriority="high" /></div>
   <div class="model-hero__content">
     <div class="container">
       <div>
@@ -80,7 +80,7 @@ const nav = [
           <div class="mslider__track">
             {s.slides.map((sl, i) => (
               <a class:list={['mslider__slide', { 'is-active': i === 0 }]} data-slide href={sl.src} data-lb={`slide-${s.id}`} data-caption={`${model.name} ${sl.caption || s.name}`}>
-                <img src={sl.src} alt={`${model.name} ${sl.caption || s.name}`} loading={si === 0 && i === 0 ? 'eager' : 'lazy'} width="1903" height="900" />
+                <img {...(i === 0 ? { src: sl.src } : { 'data-src': sl.src })} sizes="(max-width: 1400px) 94vw, 1320px" alt={`${model.name} ${sl.caption || s.name}`} loading={si === 0 && i === 0 ? 'eager' : 'lazy'} width="1903" height="900" />
               </a>
             ))}
           </div>

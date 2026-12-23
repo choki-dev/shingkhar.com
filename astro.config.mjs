@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
+import optimizeImages from './integrations/optimize-images.mjs';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -73,7 +74,7 @@ export default defineConfig({
     },
   },
   adapter: githubPages ? undefined : cloudflare(),
-  integrations: githubPages ? [prefixRootLinks()] : [formApi()],
+  integrations: githubPages ? [optimizeImages(BASE), prefixRootLinks()] : [formApi(), optimizeImages()],
   // Old sales offer pages were removed; send visitors (and search engines) to the model page
   redirects: {
     '/book-your-kia-seltos-today-at-nu-300000': { status: 301, destination: '/kiabhutan-seltos/' },

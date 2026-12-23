@@ -7,14 +7,14 @@ import posts from '../../../data/posts.json';
 const list = posts.filter((p) => p.category === 'sales').map((p) => ({ ...p, href: salesModelLinks[p.slug] ?? '/#showroom' }));
 const sales = site.phones[0];
 ---
-<Base title="Sales - Kia Bhutan">
+<Base title="Book a New Kia in Bhutan - Sales - Kia Bhutan" description="Book your new Kia Seltos, Sonet or Carens in Bhutan. Visit our showroom at City Mall, Chubachu, Thimphu or call our sales team.">
   <PageHero title="Sales" crumbs={[{ label: 'Inside Kia Bhutan' }, { label: 'Sales' }]} />
 
   <section class="section">
     <div class="container sales">
       {list.map((p) => (
         <article class="sales__row" data-reveal>
-          <a class="sales__img" href={p.href} tabindex="-1" aria-hidden="true"><img src={p.thumb} alt="" width="1110" height="500" loading="lazy" /></a>
+          <a class="sales__img" href={p.href} tabindex="-1" aria-hidden="true"><img src={p.thumb} sizes="(max-width: 900px) 94vw, 780px" alt="" width="1110" height="500" loading="lazy" /></a>
           <div class="sales__body">
             <h2 class="sales__title"><a href={p.href}>{p.title}</a></h2>
             <a class="sales__more" href="/contact-us/">Book now <LongArrow width={44} /></a>

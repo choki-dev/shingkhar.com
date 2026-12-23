@@ -70,6 +70,9 @@ document.querySelectorAll<HTMLElement>('[data-slider]').forEach((root) => {
     const im = imgOf(n);
     if (!im) return Promise.resolve();
     im.loading = 'eager';
+    // slides after the first keep their address in data-src until they are needed
+    if (im.dataset.srcset) { im.srcset = im.dataset.srcset; delete im.dataset.srcset; }
+    if (im.dataset.src) { im.src = im.dataset.src; delete im.dataset.src; }
     return (im.complete && im.naturalWidth ? Promise.resolve() : new Promise<void>((r) => { im.addEventListener('load', () => r(), { once: true }); im.addEventListener('error', () => r(), { once: true }); }))
       .then(() => im.decode?.().catch(() => {}));
   };
@@ -88,7 +91,9 @@ document.querySelectorAll<HTMLElement>('[data-slider]').forEach((root) => {
 
   function show(i: number, user = false) {
     index = i;
-    ready(index + 1); // warm up the next one
+    // warm up the next one, after the page itself has loaded
+    if (document.readyState === 'complete') ready(index + 1);
+    else window.addEventListener('load', () => { if (visible) ready(index + 1); }, { once: true });
     slides.forEach((s, n) => {
       s.classList.toggle('is-active', n === index);
       s.setAttribute('aria-hidden', String(n !== index));
@@ -123,7 +128,7 @@ document.querySelectorAll<HTMLElement>('[data-slider]').forEach((root) => {
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([e]) => {
       visible = e.isIntersecting;
-      if (visible) { ready(index); ready(index + 1); }
+      if (visible) { ready(index); if (document.readyState === 'complete') ready(index + 1); }
       refresh();
     }, { rootMargin: '200px 0px' }).observe(root);
   }

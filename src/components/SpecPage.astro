@@ -28,7 +28,7 @@ const tabId = (t: string) => t.toLowerCase().replace(/\+/g, '-plus').replace(/[^
     <div class="trim" data-panel={tabId(t.tab)} role="tabpanel" hidden={i !== 0}>
       <div class="container">
         <div class="trim__hero">
-          {t.image && <img src={t.image} alt={t.name} loading={i === 0 ? 'eager' : 'lazy'} />}
+          {t.image && <img src={t.image} sizes="(max-width: 900px) 94vw, 780px" alt={t.name} loading={i === 0 ? 'eager' : 'lazy'} />}
           <div>
             <h2>{t.name}</h2>
             <div class="measures">

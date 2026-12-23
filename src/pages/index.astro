@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import InsideKia from '../components/InsideKia.astro';
 import HoursTable from '../components/HoursTable.astro';
-import { site, heroSlides, modelsAll, modelsNew } from '../data/site';
+import { site, dealerSchema, heroSlides, modelsAll, modelsNew } from '../data/site';
 
 const groups = [
   { key: 'all', label: 'All Vehicles', list: modelsAll },
@@ -15,13 +15,13 @@ const specLinks: Record<string, string> = {
 };
 
 ---
-<Base transparentHeader>
+<Base title="Kia Bhutan - Official Kia Cars, Showroom and Service in Thimphu" jsonLd={[dealerSchema]} transparentHeader>
   <!-- Hero -->
   <section class="khero" data-slider data-autoplay="6000" aria-roledescription="carousel" aria-label="Kia Bhutan" tabindex="-1">
     <div class="khero__track">
       {heroSlides.map((s, i) => (
         <div class:list={['khero__slide', { 'is-active': i === 0 }]} data-slide data-href={s.href}>
-          <img src={s.src} alt={s.alt} style={`object-position:${s.focus} center`} width="2000" height="1125" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
+          <img {...(i === 0 ? { src: s.src } : { 'data-src': s.src })} sizes="max(100vw, 178vh)" alt={s.alt} style={`object-position:${s.focus} center`} width="2000" height="1125" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
           <p class="khero__name">{s.model}</p>
         </div>
       ))}
@@ -60,7 +60,7 @@ const specLinks: Record<string, string> = {
               <div class="krange__track" data-rail-track>
                 {g.list.map((m) => (
                   <article class="kcar">
-                    <a class="kcar__img" href={`/${m.slug}/`}><img src={m.thumb} alt={m.name} loading="lazy" /></a>
+                    <a class="kcar__img" href={`/${m.slug}/`}><img src={m.thumb} sizes="(max-width: 700px) 80vw, 420px" alt={`Kia ${m.name}`} loading="lazy" /></a>
                     <h3 class="kcar__name">{m.name}</h3>
                     <div class="kcar__actions">
                       <a class="kbtn kbtn--grey" href={`/${m.slug}/`}>Learn More</a>

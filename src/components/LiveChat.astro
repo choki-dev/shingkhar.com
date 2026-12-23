@@ -1,0 +1,30 @@
+---
+// Tawk.to live chat. IDs come from `tawk` in src/data/site.ts.
+// Until they are filled in, the WhatsApp button stays so visitors can still reach us.
+import WhatsAppChat from './WhatsAppChat.astro';
+import { tawk } from '../data/site';
+const src = tawk.propertyId && tawk.widgetId ? `https://embed.tawk.to/${tawk.propertyId}/${tawk.widgetId}` : null;
+---
+{src ? (
+  <script is:inline define:vars={{ src }}>
+    window.Tawk_API = window.Tawk_API || {};
+    window.Tawk_LoadStart = new Date();
+    // Hide the chat bubble while the mobile menu is open
+    window.Tawk_API.onLoad = function () {
+      var hidden = false;
+      new MutationObserver(function () {
+        var open = document.body.classList.contains('nav-open');
+        if (open === hidden) return;
+        hidden = open;
+        if (open) window.Tawk_API.hideWidget();
+        else window.Tawk_API.showWidget();
+      }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    };
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    s.charset = 'UTF-8';
+    s.setAttribute('crossorigin', '*');
+    document.head.appendChild(s);
+  </script>
+) : <WhatsAppChat />}

@@ -13,7 +13,7 @@ const cols = [
   { title: 'Sales', links: posts.filter((p) => p.category === 'sales').map((p) => ({ label: p.title, href: salesModelLinks[p.slug] ?? '/category/uncategorized/sales/' })) },
 ];
 ---
-<Base title="Sitemap - Kia Bhutan">
+<Base title="Sitemap - Kia Bhutan" description="All pages on the Kia Bhutan website: cars, service, spare parts, news and contact details.">
   <PageHero title="sitemap" crumbs={[{ label: 'sitemap' }]} />
   <section class="section">
     <div class="container sitemap-cols">

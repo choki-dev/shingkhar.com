@@ -3,9 +3,9 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import FormShell from '../components/FormShell.astro';
 import Field from '../components/Field.astro';
-import { site } from '../data/site';
+import { site, dealerSchema } from '../data/site';
 ---
-<Base title="contact us - Kia Bhutan">
+<Base title="Contact Us - Kia Bhutan Showroom, Thimphu" description="Contact Kia Bhutan for sales, service and spare parts. Phone numbers, email and showroom address at City Mall, Chubachu, Thimphu." jsonLd={[dealerSchema]}>
   <PageHero title="contact us" crumbs={[{ label: 'contact us' }]} />
 
   <section class="section">

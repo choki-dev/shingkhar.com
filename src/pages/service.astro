@@ -15,7 +15,7 @@ const techTitle = strip(tech.split('</h4>')[0] ?? '');
 const techParas = [...tech.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => strip(m[1])).filter(Boolean);
 const phone = site.phones[1];
 ---
-<Base title="Service - Kia Bhutan">
+<Base title="Kia Service Center in Thimphu - Kia Bhutan" description="Kia Service Center at Babesa, Thimphu: diagnostics, repair and genuine Kia spare parts and accessories for your Kia vehicle.">
   <PageHero title="Service" image={page.banner} position="22% center" crumbs={[{ label: 'Inside Kia Bhutan' }, { label: 'Service' }]} />
 
   <!-- Welcome -->

@@ -27,6 +27,15 @@ export const site = {
   homeVideo: 'boYtpG5Ifg8',
 };
 
+/**
+ * Tawk.to live chat. Dashboard > Administration > Channels > Chat Widget shows
+ * a link like https://tawk.to/chat/PROPERTY_ID/WIDGET_ID
+ */
+export const tawk = { propertyId: '', widgetId: '' };
+
+/** Host of the GitHub Pages copy, used for share images there. */
+export const pagesOrigin = 'https://choki-dev.github.io';
+
 export const hours = [
   ['Monday', '9:00 AM-5:00 PM'],
   ['Tuesday', '9:00 AM-5:00 PM'],
@@ -77,6 +86,35 @@ export const heroSlides = [
   { src: '/images/home/hero-sportage.webp', alt: 'Kia Sportage', model: 'Sportage', href: '/kiabhutan-sportage/', focus: '22%' },
   { src: '/images/home/hero-carnival.webp', alt: 'Kia Carnival', model: 'Carnival', href: '/carnival/', focus: '18%' },
 ];
+
+/** Business details for search engines (schema.org). */
+export const dealerSchema = {
+  '@type': 'AutoDealer',
+  '@id': 'https://shingkhar.com/#dealer',
+  name: site.name,
+  legalName: site.company,
+  url: 'https://shingkhar.com/',
+  logo: 'https://shingkhar.com' + site.logo,
+  image: 'https://shingkhar.com' + site.ogImage,
+  description: site.description,
+  email: site.email,
+  telephone: site.phones[0].tel,
+  brand: { '@type': 'Brand', name: 'Kia' },
+  address: { '@type': 'PostalAddress', streetAddress: 'City Mall, Chubachu', addressLocality: 'Thimphu', addressCountry: 'BT' },
+  openingHoursSpecification: [
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '17:00' },
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '09:00', closes: '13:00' },
+  ],
+  sameAs: site.social.map((s) => s.href).filter((h) => h.startsWith('http')),
+};
+
+/** Breadcrumb trail for search engines: [name, path] pairs after Home. */
+export const breadcrumbSchema = (...items: [string, string][]) => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: ([['Home', '/']] as [string, string][]).concat(items).map(([name, path], i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: 'https://shingkhar.com' + path,
+  })),
+});
 
 /** Horizontal focus of each model page banner, so narrow screens keep the car in view. */
 export const heroFocus: Record<string, string> = {

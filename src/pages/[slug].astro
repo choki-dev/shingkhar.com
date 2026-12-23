@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import ModelPage from '../components/ModelPage.astro';
 import SpecPage from '../components/SpecPage.astro';
 import PostPage from '../components/PostPage.astro';
-import { allModels } from '../data/site';
+import { allModels, breadcrumbSchema } from '../data/site';
 import specs from '../data/specs.json';
 import posts from '../data/posts.json';
 
@@ -18,7 +18,27 @@ export function getStaticPaths() {
 
 const props = Astro.props as any;
 const title =
-  props.kind === 'model' ? props.model.title : props.kind === 'spec' ? props.spec.title : `${props.post.title} - Kia Bhutan`;
+  props.kind === 'model' ? `Kia ${props.model.name} in Bhutan - Kia Bhutan` : props.kind === 'spec' ? `Kia ${props.spec.model} Specifications and Variants - Kia Bhutan` : `${props.post.title} - Kia Bhutan`;
+
+/** Plain text from article HTML, cut at a word near 155 characters. */
+const summary = (html: string) => {
+  const t = html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#8217;|&rsquo;/g, '’').replace(/\s+/g, ' ').trim();
+  return t.length <= 155 ? t : `${t.slice(0, 155).replace(/\s+\S*$/, '')}…`;
+};
+const has = (n: string) => props.model.blocks.some((b: any) => b.label?.endsWith(n) || b.type === n);
+const description =
+  props.kind === 'model'
+    ? `Explore the Kia ${props.model.name} in Bhutan: exterior, interior${has('Safety') ? ', safety' : ''}${has('colors') ? ', colours' : ''} and photos. Visit the Kia Bhutan showroom at City Mall, Chubachu, Thimphu.`
+    : props.kind === 'spec'
+      ? `Compare Kia ${props.spec.model} variants in Bhutan: ${props.spec.trims.map((t: any) => t.tab).join(', ')}. Engine, dimensions, features and colours.`
+      : summary(props.post.excerpt || props.post.html);
+const specModel = props.kind === 'spec' && allModels.find((m) => m.name === props.spec.model);
+const crumbs =
+  props.kind === 'model'
+    ? breadcrumbSchema([props.model.name, `/${props.model.slug}/`])
+    : props.kind === 'spec'
+      ? breadcrumbSchema(...(specModel ? [[specModel.name, `/${specModel.slug}/`] as [string, string]] : []), ['Specifications', `/${props.spec.slug}/`])
+      : breadcrumbSchema(['Kia Buzz', '/category/kia-buzz/'], [props.post.title, `/${props.post.slug}/`]);
 const image =
   props.kind === 'model'
     ? props.model.blocks.find((b: any) => b.type === 'slider')?.slides[0]?.src ?? props.model.thumb
@@ -26,7 +46,7 @@ const image =
       ? props.spec.trims[0]?.image
       : props.post.banner ?? props.post.thumb;
 ---
-<Base title={title} image={image}>
+<Base title={title} description={description} image={image} jsonLd={[crumbs]}>
   {props.kind === 'model' && <ModelPage model={props.model} />}
   {props.kind === 'spec' && <SpecPage spec={props.spec} />}
   {props.kind === 'post' && <PostPage post={props.post} />}

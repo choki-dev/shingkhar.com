@@ -8,13 +8,13 @@ const page = pages['about-us'];
 // Text taken from the existing About us page
 const talentLounge = 'https://career.kia.com/eng/main/main.kc?utm_source=kia-dealership-site-ktl&utm_medium=link&utm_campaign=ktl-pr';
 ---
-<Base title="about us - Kia Bhutan" image={page.banner}>
+<Base title="About Us - Kia Bhutan" description="Shingkhar Pvt. Ltd. has been the sole and exclusive Kia distributor in Bhutan since 1999. Learn about our team, showroom and service in Thimphu." image={page.banner}>
   <PageHero title="About us" crumbs={[{ label: 'about us' }]} />
 
   <section class="section">
     <div class="container about2">
       <figure class="about2__img" data-reveal>
-        <img src={page.banner} alt="Kia vehicles" width="2000" height="900" loading="eager" />
+        <img src={page.banner} sizes="100vw" fetchpriority="high" alt="Kia vehicles" width="2000" height="900" loading="eager" />
       </figure>
       <div class="about2__head" data-reveal>
         <h2 class="about2__title">Shingkhar Pvt. Ltd. is the sole and exclusive distributor of Kia Motors Corporation in Bhutan.</h2>
