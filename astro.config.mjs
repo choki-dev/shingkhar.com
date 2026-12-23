@@ -64,6 +64,14 @@ export default defineConfig({
   site: 'https://shingkhar.com',
   base: githubPages ? BASE : '/',
   trailingSlash: 'ignore',
+  // Support older phones. The default target writes media queries as (width<=760px), which
+  // Safari before 16.4 ignores, and drops -webkit- prefixes and the 100vh fallback.
+  vite: {
+    build: {
+      target: ['safari14', 'ios14', 'chrome87', 'edge88', 'firefox78'],
+      cssTarget: ['safari14', 'ios14', 'chrome87', 'edge88', 'firefox78'],
+    },
+  },
   adapter: githubPages ? undefined : cloudflare(),
   integrations: githubPages ? [prefixRootLinks()] : [formApi()],
   // Old sales offer pages were removed; send visitors (and search engines) to the model page

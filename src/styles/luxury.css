@@ -128,7 +128,7 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .khero__track { aspect-ratio: auto; height: 100vh; height: 100svh; min-height: 520px; max-height: none; }
 /* Portrait phones: a full-height crop would cut most of the car off, so use a shorter hero */
 @media (max-width: 760px) and (orientation: portrait) {
-  .khero__track { height: 70svh; min-height: 420px; }
+  .khero__track { height: 70vh; height: 70svh; min-height: 420px; }
 }
 .khero__dots .hero__dots { width: 240px; gap: .7rem; }
 .slider-dot span { height: 1px; background: rgba(255, 255, 255, .35); }
@@ -337,7 +337,8 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .sales__row:nth-child(even) .sales__img { order: 2; }
 .sales__img { display: block; overflow: hidden; background: #f1f1ef; }
 .sales__img img { display: block; width: 100%; aspect-ratio: 1110 / 500; object-fit: cover; transition: transform 1.4s var(--ease-lux); }
-.sales__img:hover img, .sales__row:has(.sales__title a:hover) .sales__img img { transform: scale(1.04); }
+.sales__img:hover img { transform: scale(1.04); }
+.sales__row:has(.sales__title a:hover) .sales__img img { transform: scale(1.04); }
 .sales__title a { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .6s var(--ease-lux); }
 .sales__title a:hover { background-size: 100% 1px; }
 .sales__more { align-self: flex-start; color: var(--ink); text-decoration: none; }
@@ -604,3 +605,29 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
   .gallery__item:last-child:nth-child(odd) img { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 640px) { .parts__steps { grid-template-columns: 1fr; } }
+
+/* ---------- All devices ---------- */
+@media (max-width: 900px) { .kvisit { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .kvisit__card { padding: 1.8rem 1.2rem; }
+  .kvisit__map iframe { min-height: 320px; }
+  .kvisit .hours { width: 100%; font-size: .92rem; }
+  .kvisit .hours tr.is-today td:first-child::after { display: block; width: max-content; margin: .3rem 0 0; }
+}
+/* iOS zooms the page when a focused field is smaller than 16px */
+@media (max-width: 1099px) { .field input, .field select, .field textarea { font-size: 16px; } }
+/* iOS collapses empty date fields and centres their text */
+.field input[type="date"] { min-height: 3.2rem; }
+.field input::-webkit-date-and-time-value { text-align: left; }
+/* Comfortable touch targets */
+@media (pointer: coarse) {
+  .link-arrow, .sales__more { padding-block: .7rem; }
+  .slider-dot { height: 32px; }
+}
+/* Phones held sideways: banners fit the screen instead of running below it */
+@media (max-height: 520px) and (orientation: landscape) {
+  .khero__track { min-height: 280px; }
+  .khero__name { bottom: 7.2rem; font-size: 2rem; }
+  .khero__bottom { gap: .8rem; bottom: 1rem; }
+  .model-hero__img { min-height: 260px; }
+}

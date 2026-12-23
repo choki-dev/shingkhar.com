@@ -11,7 +11,7 @@ export const site = {
   showroom: 'City Mall, Chubachu, Thimphu',
   serviceCenter: 'Babesa, Thimphu',
   email: 'kiabhutansales@gmail.com',
-  emailHref: 'mailto:kiabhutansales1@gmail.com',
+  emailHref: 'mailto:kiabhutansales@gmail.com',
   phones: [
     { label: 'Sales', display: '+975-2-326826 / 77 32 90 06', tel: '+9752326826' },
     { label: 'Service', display: '+975-77 77 79 19', tel: '+97577777919' },
