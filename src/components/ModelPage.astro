@@ -1,13 +1,13 @@
 ---
 import Icon from './Icon.astro';
-import { sectionName, slugify, heroSlides, type Model } from '../data/site';
+import { sectionName, slugify, heroSlides, heroFocus, type Model } from '../data/site';
 
 interface Props { model: Model }
 const { model } = Astro.props;
 type Block = any;
 
 // Group page blocks into sections: every slider opens a new section,
-// galleries attach to the section above them.
+// galleries attach to the section above them, unless their label names a new section.
 type Section = { id: string; name: string; slides: { src: string; caption: string }[]; galleries: Block[] };
 const sections: Section[] = [];
 let colors: Block | null = null;
@@ -17,7 +17,8 @@ for (const b of model.blocks as Block[]) {
     const name = sectionName(b.label);
     sections.push({ id: slugify(name), name, slides: b.slides, galleries: [] });
   } else if (b.type === 'gallery') {
-    if (!sections.length) sections.push({ id: 'gallery', name: 'Gallery', slides: [], galleries: [] });
+    const name = b.label ? sectionName(b.label) : sections.length ? null : 'Gallery';
+    if (name && sections[sections.length - 1]?.name !== name) sections.push({ id: slugify(name), name, slides: [], galleries: [] });
     sections[sections.length - 1].galleries.push(b);
   } else if (b.type === 'colors') colors = b;
   else if (b.type === 'dimensions' && (b.rows.length || b.image)) dims = b;
@@ -36,7 +37,7 @@ const nav = [
 ];
 ---
 <section class="model-hero">
-  <div class="model-hero__img"><img src={hero} alt={`Kia ${model.name}`} fetchpriority="high" /></div>
+  <div class="model-hero__img"><img src={hero} alt={`Kia ${model.name}`} style={`object-position:${heroFocus[model.slug] ?? '50%'} top`} fetchpriority="high" /></div>
   <div class="model-hero__content">
     <div class="container">
       <div>

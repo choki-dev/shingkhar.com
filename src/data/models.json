@@ -2,7 +2,7 @@
  {
   "slug": "sorento",
   "name": "Sorento",
-  "thumb": "/wp-content/uploads/2019/06/Sorento-2021.jpg",
+  "thumb": "/images/models/sorento/thumb.webp",
   "group": "all",
   "title": "Sorento - Kia Bhutan",
   "blocks": [
@@ -11,270 +11,274 @@
     "label": "Sorento Exterior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Sorento-Exterior.jpg",
+      "src": "/images/models/sorento/exterior-slide-1.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Sorento-Exterior-3.jpg",
-      "caption": "Exterior"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/img_exterior2-1903x900-1.jpg",
-      "caption": "Exterior"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/Sorento-Exterior-4.jpg",
+      "src": "/images/models/sorento/exterior-slide-2.webp",
       "caption": "Exterior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sorento Exterior",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-01_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-01_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-front.webp",
+      "thumb": "/images/models/sorento/exterior-front-sm.webp",
+      "title": "Front",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-02_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-02_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-rear.webp",
+      "thumb": "/images/models/sorento/exterior-rear-sm.webp",
+      "title": "Rear",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-03_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-03_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-led-headlamps.webp",
+      "thumb": "/images/models/sorento/exterior-led-headlamps-sm.webp",
+      "title": "LED headlamps",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-04_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-04_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-panoramic-sunroof.webp",
+      "thumb": "/images/models/sorento/exterior-panoramic-sunroof-sm.webp",
+      "title": "Panoramic sunroof",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-05_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-05_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-crystal-cut-alloy-wheels.webp",
+      "thumb": "/images/models/sorento/exterior-crystal-cut-alloy-wheels-sm.webp",
+      "title": "Crystal cut alloy wheels",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-06_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-06_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-roof-rails.webp",
+      "thumb": "/images/models/sorento/exterior-roof-rails-sm.webp",
+      "title": "Roof rails",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-07_result_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-sorento-mq4-21my-thum-exterior-07_result_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-door-handles.webp",
+      "thumb": "/images/models/sorento/exterior-door-handles-sm.webp",
+      "title": "Door handles",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2021/06/Asset-5-1.png",
-      "thumb": "/wp-content/uploads/2021/06/Asset-5-1-278x300.png",
-      "title": "",
+      "full": "/images/models/sorento/exterior-shark-fin-antenna.webp",
+      "thumb": "/images/models/sorento/exterior-shark-fin-antenna-sm.webp",
+      "title": "Shark fin antenna",
       "caption": "",
-      "w": 278,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/Asset-6.png",
-      "thumb": "/wp-content/uploads/2021/06/Asset-6-300x188.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 188
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/Asset-7.png",
-      "thumb": "/wp-content/uploads/2021/06/Asset-7-300x255.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 255
+      "w": 560,
+      "h": 411
      }
     ]
    },
    {
-    "type": "slider",
+    "type": "colors",
+    "colors": [
+     {
+      "name": "Imperial Blue",
+      "swatch": "#0b2058",
+      "image": "/images/models/sorento/colour-imperial-blue.webp"
+     },
+     {
+      "name": "Dark Gun Metal (Matte)",
+      "swatch": "#43474b",
+      "image": "/images/models/sorento/colour-dark-gun-metal-matte.webp"
+     },
+     {
+      "name": "Gravity Gray",
+      "swatch": "#373b3b",
+      "image": "/images/models/sorento/colour-gravity-gray.webp"
+     },
+     {
+      "name": "Pewter Olive",
+      "swatch": "#2f3a2a",
+      "image": "/images/models/sorento/colour-pewter-olive.webp"
+     },
+     {
+      "name": "Aurora Black Pearl",
+      "swatch": "#000",
+      "image": "/images/models/sorento/colour-aurora-black-pearl.webp"
+     },
+     {
+      "name": "Ivory Silver Gloss",
+      "swatch": "#b9b8b3",
+      "image": "/images/models/sorento/colour-ivory-silver-gloss.webp"
+     },
+     {
+      "name": "Magma Red",
+      "swatch": "#8f1016",
+      "image": "/images/models/sorento/colour-magma-red.webp"
+     },
+     {
+      "name": "Glacier White Pearl",
+      "swatch": "#e4e0e0",
+      "image": "/images/models/sorento/colour-glacier-white-pearl.webp"
+     }
+    ],
+    "specLink": null
+   },
+   {
+    "type": "gallery",
     "label": "Sorento Interior",
-    "slides": [
+    "items": [
      {
-      "src": "/wp-content/uploads/2021/06/img_exterior2-1903x900-2.jpg",
-      "caption": "Interior"
+      "full": "/images/models/sorento/interior-dashboard.webp",
+      "thumb": "/images/models/sorento/interior-dashboard-sm.webp",
+      "title": "Dashboard",
+      "caption": "",
+      "w": 560,
+      "h": 411
      },
      {
-      "src": "/wp-content/uploads/2021/06/iNTERIOR.jpg",
-      "caption": "Interior"
+      "full": "/images/models/sorento/interior-digital-cluster.webp",
+      "thumb": "/images/models/sorento/interior-digital-cluster-sm.webp",
+      "title": "Digital cluster",
+      "caption": "",
+      "w": 560,
+      "h": 411
      },
      {
-      "src": "/wp-content/uploads/2019/06/img_interior3-1903x900.jpg",
-      "caption": "Interior"
+      "full": "/images/models/sorento/interior-infotainment-screen.webp",
+      "thumb": "/images/models/sorento/interior-infotainment-screen-sm.webp",
+      "title": "Infotainment screen",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-climate-control.webp",
+      "thumb": "/images/models/sorento/interior-climate-control-sm.webp",
+      "title": "Climate control",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-front-seats.webp",
+      "thumb": "/images/models/sorento/interior-front-seats-sm.webp",
+      "title": "Front seats",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-6-and-7-seat-layouts.webp",
+      "thumb": "/images/models/sorento/interior-6-and-7-seat-layouts-sm.webp",
+      "title": "6 and 7 seat layouts",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-second-row-seats.webp",
+      "thumb": "/images/models/sorento/interior-second-row-seats-sm.webp",
+      "title": "Second row seats",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-ventilated-seats.webp",
+      "thumb": "/images/models/sorento/interior-ventilated-seats-sm.webp",
+      "title": "Ventilated seats",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-power-driver-seat.webp",
+      "thumb": "/images/models/sorento/interior-power-driver-seat-sm.webp",
+      "title": "Power driver seat",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/interior-speaker-system.webp",
+      "thumb": "/images/models/sorento/interior-speaker-system-sm.webp",
+      "title": "Speaker system",
+      "caption": "",
+      "w": 560,
+      "h": 411
      }
     ]
    },
    {
     "type": "gallery",
-    "items": [
-     {
-      "full": "/wp-content/uploads/2019/08/img-interior-detail4-1500x1500.jpg",
-      "thumb": "/wp-content/uploads/2019/08/img-interior-detail4-1500x1500-300x198.jpg",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 198
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail1.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail1-300x228.jpg",
-      "title": "2nd row seatback lever",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail7.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail7-300x228.jpg",
-      "title": "Integrated Memory System (IMS)",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail8.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail8-300x228.jpg",
-      "title": "Harman/Kardon premium sound system",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail3.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail3-300x228.jpg",
-      "title": "Heated and ventilated seats",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail6.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail6-300x228.jpg",
-      "title": "8˝ audio visual navigation system",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail9.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail9-300x228.jpg",
-      "title": "Tailgate memory function",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail5.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail5-300x228.jpg",
-      "title": "7” TFT-LCD supervision cluster",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/06/img_interior_detail2.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_interior_detail2-300x228.jpg",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/08/img-interior-detail10.jpg",
-      "thumb": "/wp-content/uploads/2019/08/img-interior-detail10-300x228.jpg",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     },
-     {
-      "full": "/wp-content/uploads/2019/08/img-interior-detail6.jpg",
-      "thumb": "/wp-content/uploads/2019/08/img-interior-detail6-300x228.jpg",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 228
-     }
-    ]
-   },
-   {
-    "type": "slider",
     "label": "Sorento Highlights",
-    "slides": [
-     {
-      "src": "/wp-content/uploads/2021/06/Sorento-Exterior-5.jpg",
-      "caption": "Highlight"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/Sorento-Exterior-6.jpg",
-      "caption": ""
-     }
-    ]
-   },
-   {
-    "type": "gallery",
     "items": [
      {
-      "full": "/wp-content/uploads/2019/06/thumb_highlight_detail1.jpg",
-      "thumb": "/wp-content/uploads/2019/06/thumb_highlight_detail1-300x228.jpg",
-      "title": "Seat Work-In System",
+      "full": "/images/models/sorento/highlights-black-high-gloss-grille.webp",
+      "thumb": "/images/models/sorento/highlights-black-high-gloss-grille-sm.webp",
+      "title": "Black high gloss grille",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2019/06/img_highlight_detail2.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_highlight_detail2-300x228.jpg",
-      "title": "Black Colour Package",
+      "full": "/images/models/sorento/highlights-black-high-gloss-mirrors.webp",
+      "thumb": "/images/models/sorento/highlights-black-high-gloss-mirrors-sm.webp",
+      "title": "Black high gloss mirrors",
       "caption": "",
-      "w": 300,
-      "h": 228
-     }
-    ]
-   },
-   {
-    "type": "slider",
-    "label": "Sorento Performance",
-    "slides": [
-     {
-      "src": "/wp-content/uploads/2019/06/img_performance1-1903x900.jpg",
-      "caption": "Performance"
+      "w": 560,
+      "h": 411
      },
      {
-      "src": "/wp-content/uploads/2019/06/img_performance2-1903x900.jpg",
-      "caption": "Performance"
+      "full": "/images/models/sorento/highlights-black-alloy-wheels.webp",
+      "thumb": "/images/models/sorento/highlights-black-alloy-wheels-sm.webp",
+      "title": "Black alloy wheels",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/highlights-black-belt-line.webp",
+      "thumb": "/images/models/sorento/highlights-black-belt-line-sm.webp",
+      "title": "Black belt line",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/highlights-black-fender-garnish.webp",
+      "thumb": "/images/models/sorento/highlights-black-fender-garnish-sm.webp",
+      "title": "Black fender garnish",
+      "caption": "",
+      "w": 560,
+      "h": 411
+     },
+     {
+      "full": "/images/models/sorento/highlights-gunmetal-skid-plate.webp",
+      "thumb": "/images/models/sorento/highlights-gunmetal-skid-plate-sm.webp",
+      "title": "Gunmetal skid plate",
+      "caption": "",
+      "w": 560,
+      "h": 411
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sorento Performance",
     "items": [
      {
       "full": "/wp-content/uploads/2019/06/img_performance_detail2.jpg",
@@ -319,73 +323,72 @@
     ]
    },
    {
-    "type": "slider",
-    "label": "Sorento Safety",
-    "slides": [
-     {
-      "src": "/wp-content/uploads/2019/06/img_safety1-1903x900.jpg",
-      "caption": "Safety"
-     },
-     {
-      "src": "/wp-content/uploads/2019/06/img_safety2-1903x900.jpg",
-      "caption": "Safety"
-     },
-     {
-      "src": "/wp-content/uploads/2019/08/img-safety3-1-1903x900.jpg",
-      "caption": "Safety"
-     }
-    ]
-   },
-   {
     "type": "gallery",
+    "label": "Sorento Safety",
     "items": [
      {
-      "full": "/wp-content/uploads/2019/06/img_safety_detail1.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_safety_detail1-300x228.jpg",
-      "title": "Six airbags",
+      "full": "/images/models/sorento/safety-airbags.webp",
+      "thumb": "/images/models/sorento/safety-airbags-sm.webp",
+      "title": "Airbags",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2019/06/img_safety_detail2.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_safety_detail2-300x228.jpg",
-      "title": "Emergency Fastening Device (EFD)",
+      "full": "/images/models/sorento/safety-360-camera.webp",
+      "thumb": "/images/models/sorento/safety-360-camera-sm.webp",
+      "title": "360° camera",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2019/06/img_safety_detail3.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_safety_detail3-300x228.jpg",
-      "title": "Rear sub-frame",
+      "full": "/images/models/sorento/safety-electronic-stability-control-esc.webp",
+      "thumb": "/images/models/sorento/safety-electronic-stability-control-esc-sm.webp",
+      "title": "Electronic Stability Control (ESC)",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2019/06/img_safety_detail4.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_safety_detail4-300x228.jpg",
-      "title": "Upright rear shock-absorber",
+      "full": "/images/models/sorento/safety-parking-sensors.webp",
+      "thumb": "/images/models/sorento/safety-parking-sensors-sm.webp",
+      "title": "Parking sensors",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2019/06/img_safety_detail5.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_safety_detail5-300x228.jpg",
-      "title": "Hill-start Assist Control (HAC)",
+      "full": "/images/models/sorento/safety-smart-power-tailgate.webp",
+      "thumb": "/images/models/sorento/safety-smart-power-tailgate-sm.webp",
+      "title": "Smart power tailgate",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 411
      },
      {
-      "full": "/wp-content/uploads/2019/06/img_safety_detail6.jpg",
-      "thumb": "/wp-content/uploads/2019/06/img_safety_detail6-300x228.jpg",
-      "title": "Vehicle Stability Management (VSM)",
+      "full": "/images/models/sorento/safety-blind-view-monitor.webp",
+      "thumb": "/images/models/sorento/safety-blind-view-monitor-sm.webp",
+      "title": "Blind View Monitor",
       "caption": "",
-      "w": 300,
-      "h": 228
+      "w": 560,
+      "h": 350
+     },
+     {
+      "full": "/images/models/sorento/safety-driver-attention-warning.webp",
+      "thumb": "/images/models/sorento/safety-driver-attention-warning-sm.webp",
+      "title": "Driver Attention Warning",
+      "caption": "",
+      "w": 560,
+      "h": 350
+     },
+     {
+      "full": "/images/models/sorento/safety-forward-collision-warning.webp",
+      "thumb": "/images/models/sorento/safety-forward-collision-warning-sm.webp",
+      "title": "Forward Collision Warning",
+      "caption": "",
+      "w": 560,
+      "h": 350
      }
     ]
    },
@@ -446,74 +449,99 @@
  {
   "slug": "kiabhutan-sportage",
   "name": "Sportage",
-  "thumb": "/wp-content/uploads/2019/06/All-Vehicle-Sportage-2.png",
+  "thumb": "/images/models/sportage/thumb.webp",
   "group": "all",
   "title": "Sportage - Kia Bhutan",
   "blocks": [
    {
     "type": "slider",
-    "label": "sportage exterior",
+    "label": "Sportage Exterior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2019/09/kia-sportage-19my-exterior-01-w-1903x900.jpg",
+      "src": "/images/models/sportage/exterior-slide-1.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2019/07/p01-1691x800.jpg",
+      "src": "/images/models/sportage/exterior-slide-2.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2019/07/p2-1691x800.jpg",
+      "src": "/images/models/sportage/exterior-slide-3.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2019/07/min_p1-1280x605.jpg",
+      "src": "/images/models/sportage/exterior-slide-4.webp",
       "caption": "Exterior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sportage Exterior",
     "items": [
      {
-      "full": "/wp-content/uploads/2019/09/p2-3.jpg",
-      "thumb": "/wp-content/uploads/2019/09/p2-3-300x163.jpg",
-      "title": "",
+      "full": "/images/models/sportage/exterior-front.webp",
+      "thumb": "/images/models/sportage/exterior-front-sm.webp",
+      "title": "Front",
       "caption": "",
-      "w": 300,
-      "h": 163
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-01-w.jpg",
-      "thumb": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-01-w-300x225.jpg",
-      "title": "",
+      "full": "/images/models/sportage/exterior-rear.webp",
+      "thumb": "/images/models/sportage/exterior-rear-sm.webp",
+      "title": "Rear",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-02-w.jpg",
-      "thumb": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-02-w-300x225.jpg",
-      "title": "",
+      "full": "/images/models/sportage/exterior-side.webp",
+      "thumb": "/images/models/sportage/exterior-side-sm.webp",
+      "title": "Side",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-03-w.jpg",
-      "thumb": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-03-w-300x225.jpg",
-      "title": "",
+      "full": "/images/models/sportage/exterior-rear-view.webp",
+      "thumb": "/images/models/sportage/exterior-rear-view-sm.webp",
+      "title": "Rear view",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 268
      },
      {
-      "full": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-04-w.jpg",
-      "thumb": "/wp-content/uploads/2019/09/kia-pop-sportage-19my-exterior-04-w-300x225.jpg",
-      "title": "",
+      "full": "/images/models/sportage/exterior-led-headlamps.webp",
+      "thumb": "/images/models/sportage/exterior-led-headlamps-sm.webp",
+      "title": "LED headlamps",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/sportage/exterior-led-rear-lamps.webp",
+      "thumb": "/images/models/sportage/exterior-led-rear-lamps-sm.webp",
+      "title": "LED rear lamps",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/sportage/exterior-x-line-grille-and-emblem.webp",
+      "thumb": "/images/models/sportage/exterior-x-line-grille-and-emblem-sm.webp",
+      "title": "X-Line grille and emblem",
+      "caption": "",
+      "w": 560,
+      "h": 370
+     },
+     {
+      "full": "/images/models/sportage/exterior-x-line.webp",
+      "thumb": "/images/models/sportage/exterior-x-line-sm.webp",
+      "title": "X-Line",
+      "caption": "",
+      "w": 560,
+      "h": 242
      }
     ]
    },
@@ -522,204 +550,211 @@
     "label": "Sportage Interior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2019/09/p3-1280x605.jpg",
+      "src": "/images/models/sportage/interior-slide-1.webp",
       "caption": "Interior"
      },
      {
-      "src": "/wp-content/uploads/2019/09/p4-1-1691x800.jpg",
+      "src": "/images/models/sportage/interior-slide-2.webp",
       "caption": "Interior"
      },
      {
-      "src": "/wp-content/uploads/2019/09/Seats-of-Sportage-1329x629.jpg",
+      "src": "/images/models/sportage/interior-slide-3.webp",
+      "caption": "Interior"
+     },
+     {
+      "src": "/images/models/sportage/interior-slide-4.webp",
       "caption": "Interior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sportage Interior",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-01_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-01_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-cabin.webp",
+      "thumb": "/images/models/sportage/interior-cabin-sm.webp",
+      "title": "Cabin",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 261
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-02_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-02_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-seat-design.webp",
+      "thumb": "/images/models/sportage/interior-seat-design-sm.webp",
+      "title": "Seat design",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-03_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-03_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-ventilated-seats.webp",
+      "thumb": "/images/models/sportage/interior-ventilated-seats-sm.webp",
+      "title": "Ventilated seats",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-04_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-04_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-full-auto-air-conditioning.webp",
+      "thumb": "/images/models/sportage/interior-full-auto-air-conditioning-sm.webp",
+      "title": "Full auto air conditioning",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-05_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-05_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-manual-air-conditioning.webp",
+      "thumb": "/images/models/sportage/interior-manual-air-conditioning-sm.webp",
+      "title": "Manual air conditioning",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-07_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-07_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-front-usb-ports.webp",
+      "thumb": "/images/models/sportage/interior-front-usb-ports-sm.webp",
+      "title": "Front USB ports",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-09_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-09_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-side-usb-port.webp",
+      "thumb": "/images/models/sportage/interior-side-usb-port-sm.webp",
+      "title": "Side USB port",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-10_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-10_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-cup-holders.webp",
+      "thumb": "/images/models/sportage/interior-cup-holders-sm.webp",
+      "title": "Cup holders",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-11_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-11_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-seat-memory-buttons.webp",
+      "thumb": "/images/models/sportage/interior-seat-memory-buttons-sm.webp",
+      "title": "Seat memory buttons",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-12_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-12_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-x-line-black-headlining.webp",
+      "thumb": "/images/models/sportage/interior-x-line-black-headlining-sm.webp",
+      "title": "X-Line black headlining",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 374
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-14_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-14_result-275x300.png",
-      "title": "",
+      "full": "/images/models/sportage/interior-sun-visor-lamp.webp",
+      "thumb": "/images/models/sportage/interior-sun-visor-lamp-sm.webp",
+      "title": "Sun visor lamp",
       "caption": "",
-      "w": 275,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-06_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-06_result-1-275x300.png",
-      "title": "",
-      "caption": "",
-      "w": 275,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-08_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-08_result-275x300.png",
-      "title": "",
-      "caption": "",
-      "w": 275,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-13_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-13_result-275x300.png",
-      "title": "",
-      "caption": "",
-      "w": 275,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/Seltos-RoomForEverything-weekend_trips-new_result.jpg",
-      "thumb": "/wp-content/uploads/2021/06/Seltos-RoomForEverything-weekend_trips-new_result-184x300.jpg",
-      "title": "",
-      "caption": "",
-      "w": 184,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/seltos-safety-tpms-00_result.png",
-      "thumb": "/wp-content/uploads/2021/06/seltos-safety-tpms-00_result-300x150.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 150
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/SELTOS_800x520_3_result.png",
-      "thumb": "/wp-content/uploads/2021/06/SELTOS_800x520_3_result-300x168.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 168
+      "w": 560,
+      "h": 318
      }
     ]
    },
    {
     "type": "slider",
-    "label": "sportage highlights",
+    "label": "Sportage Highlights",
     "slides": [
      {
-      "src": "/wp-content/uploads/2019/07/p1-1691x800.jpg",
-      "caption": "Highlights"
-     },
-     {
-      "src": "/wp-content/uploads/2019/07/p3-1280x605.jpg",
+      "src": "/images/models/sportage/highlights-slide-1.webp",
       "caption": "Highlights"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sportage Highlights",
     "items": [
      {
-      "full": "/wp-content/uploads/2019/07/p41.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p41-300x141.jpg",
-      "title": "",
+      "full": "/images/models/sportage/highlights-surround-view-monitor.webp",
+      "thumb": "/images/models/sportage/highlights-surround-view-monitor-sm.webp",
+      "title": "Surround View Monitor",
       "caption": "",
-      "w": 300,
-      "h": 141
+      "w": 560,
+      "h": 369
+     },
+     {
+      "full": "/images/models/sportage/highlights-head-up-display.webp",
+      "thumb": "/images/models/sportage/highlights-head-up-display-sm.webp",
+      "title": "Head-up display",
+      "caption": "",
+      "w": 560,
+      "h": 251
+     },
+     {
+      "full": "/images/models/sportage/highlights-power-tailgate.webp",
+      "thumb": "/images/models/sportage/highlights-power-tailgate-sm.webp",
+      "title": "Power tailgate",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/sportage/highlights-fold-flat-seats.webp",
+      "thumb": "/images/models/sportage/highlights-fold-flat-seats-sm.webp",
+      "title": "Fold flat seats",
+      "caption": "",
+      "w": 560,
+      "h": 369
+     },
+     {
+      "full": "/images/models/sportage/highlights-luggage-space.webp",
+      "thumb": "/images/models/sportage/highlights-luggage-space-sm.webp",
+      "title": "Luggage space",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/sportage/highlights-reverse-linked-door-mirror.webp",
+      "thumb": "/images/models/sportage/highlights-reverse-linked-door-mirror-sm.webp",
+      "title": "Reverse-linked door mirror",
+      "caption": "",
+      "w": 560,
+      "h": 374
      }
     ]
    },
    {
     "type": "slider",
-    "label": "sportage performance",
+    "label": "Sportage Performance",
     "slides": [
      {
-      "src": "/wp-content/uploads/2019/07/p12-1691x800.jpg",
-      "caption": "Performance"
-     },
-     {
-      "src": "/wp-content/uploads/2019/07/p13-1693x801.jpg",
+      "src": "/images/models/sportage/performance-slide-1.webp",
       "caption": "Performance"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sportage Performance",
     "items": [
+     {
+      "full": "/images/models/sportage/performance-terrain-mode.webp",
+      "thumb": "/images/models/sportage/performance-terrain-mode-sm.webp",
+      "title": "Terrain mode",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/sportage/performance-paddle-shifters.webp",
+      "thumb": "/images/models/sportage/performance-paddle-shifters-sm.webp",
+      "title": "Paddle shifters",
+      "caption": "",
+      "w": 560,
+      "h": 369
+     },
      {
       "full": "/wp-content/uploads/2019/07/p2_21.jpg",
       "thumb": "/wp-content/uploads/2019/07/p2_21-300x220.jpg",
@@ -748,64 +783,77 @@
    },
    {
     "type": "slider",
-    "label": "sportage safety",
+    "label": "Sportage Safety",
     "slides": [
      {
-      "src": "/wp-content/uploads/2019/09/p1-1-1691x800.jpg",
+      "src": "/images/models/sportage/safety-slide-1.webp",
+      "caption": "Safety"
+     },
+     {
+      "src": "/images/models/sportage/safety-slide-2.webp",
       "caption": "Safety"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sportage Safety",
     "items": [
      {
-      "full": "/wp-content/uploads/2019/07/p1_1.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p1_1-300x215.jpg",
-      "title": "Blind-Spot Collision Warning (BCW)",
+      "full": "/images/models/sportage/safety-forward-collision-avoidance-assist.webp",
+      "thumb": "/images/models/sportage/safety-forward-collision-avoidance-assist-sm.webp",
+      "title": "Forward Collision-Avoidance Assist",
       "caption": "",
-      "w": 300,
-      "h": 215
+      "w": 560,
+      "h": 371
      },
      {
-      "full": "/wp-content/uploads/2019/07/p1_2.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p1_2-300x215.jpg",
-      "title": "Rear Cross-Traffic Collision Warning (RCCW)",
+      "full": "/images/models/sportage/safety-lane-keeping-assist.webp",
+      "thumb": "/images/models/sportage/safety-lane-keeping-assist-sm.webp",
+      "title": "Lane Keeping Assist",
       "caption": "",
-      "w": 300,
-      "h": 215
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2019/07/p1_3.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p1_3-300x215.jpg",
-      "title": "Parking Distance Warning-Forward (PDW-F)",
+      "full": "/images/models/sportage/safety-rear-cross-traffic-collision-avoidance-assist.webp",
+      "thumb": "/images/models/sportage/safety-rear-cross-traffic-collision-avoidance-assist-sm.webp",
+      "title": "Rear Cross-Traffic Collision-Avoidance Assist",
       "caption": "",
-      "w": 300,
-      "h": 215
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2019/07/p1_4.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p1_4-300x215.jpg",
-      "title": "Vehicle Stability Management (VSM)",
+      "full": "/images/models/sportage/safety-safe-exit-assist.webp",
+      "thumb": "/images/models/sportage/safety-safe-exit-assist-sm.webp",
+      "title": "Safe Exit Assist",
       "caption": "",
-      "w": 300,
-      "h": 215
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2019/07/p1_5.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p1_5-300x215.jpg",
-      "title": "Cruise Control (CC)",
+      "full": "/images/models/sportage/safety-parking-collision-avoidance-assist.webp",
+      "thumb": "/images/models/sportage/safety-parking-collision-avoidance-assist-sm.webp",
+      "title": "Parking Collision-Avoidance Assist",
       "caption": "",
-      "w": 300,
-      "h": 215
+      "w": 560,
+      "h": 431
      },
      {
-      "full": "/wp-content/uploads/2019/07/p1_6.jpg",
-      "thumb": "/wp-content/uploads/2019/07/p1_6-300x215.jpg",
-      "title": "Drive Mode Select (DMS)",
+      "full": "/images/models/sportage/safety-forward-attention-warning.webp",
+      "thumb": "/images/models/sportage/safety-forward-attention-warning-sm.webp",
+      "title": "Forward Attention Warning",
       "caption": "",
-      "w": 300,
-      "h": 215
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/sportage/safety-hands-on-detection-steering-wheel.webp",
+      "thumb": "/images/models/sportage/safety-hands-on-detection-steering-wheel-sm.webp",
+      "title": "Hands-on detection steering wheel",
+      "caption": "",
+      "w": 560,
+      "h": 374
      }
     ]
    },
@@ -874,7 +922,7 @@
  {
   "slug": "kiabhutan-seltos",
   "name": "Seltos",
-  "thumb": "/wp-content/uploads/2019/09/All-Vehicle-Seltos.png",
+  "thumb": "/images/models/seltos/thumb.webp",
   "group": "all",
   "title": "Seltos - Kia Bhutan",
   "blocks": [
@@ -883,85 +931,134 @@
     "label": "Seltos Exterior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-6.jpg",
+      "src": "/images/models/seltos/exterior-slide-1.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-7.jpg",
+      "src": "/images/models/seltos/exterior-slide-2.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-8.jpg",
-      "caption": "Exterior"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-9.jpg",
-      "caption": "Exterior"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-10.jpg",
+      "src": "/images/models/seltos/exterior-slide-3.webp",
       "caption": "Exterior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Seltos Exterior",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-exterior-02_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-exterior-02_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-kia-digital-tiger-face.webp",
+      "thumb": "/images/models/seltos/exterior-kia-digital-tiger-face-sm.webp",
+      "title": "Kia Digital Tiger Face",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-exterior-06_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-exterior-06_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-ice-cube-led-projection-headlamps.webp",
+      "thumb": "/images/models/seltos/exterior-ice-cube-led-projection-headlamps-sm.webp",
+      "title": "Ice Cube LED projection headlamps",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-10_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-10_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-star-map-led-connected-tail-lamps.webp",
+      "thumb": "/images/models/seltos/exterior-star-map-led-connected-tail-lamps-sm.webp",
+      "title": "Star Map LED connected tail lamps",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-11_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-11_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-crystal-cut-alloy-wheels.webp",
+      "thumb": "/images/models/seltos/exterior-crystal-cut-alloy-wheels-sm.webp",
+      "title": "Crystal cut alloy wheels",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-12_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-12_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-flush-door-handles.webp",
+      "thumb": "/images/models/seltos/exterior-flush-door-handles-sm.webp",
+      "title": "Flush door handles",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-13_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-exterior-13_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-dual-pane-panoramic-sunroof.webp",
+      "thumb": "/images/models/seltos/exterior-dual-pane-panoramic-sunroof-sm.webp",
+      "title": "Dual pane panoramic sunroof",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/compare-seltos-01_result.png",
-      "thumb": "/wp-content/uploads/2021/06/compare-seltos-01_result-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/exterior-rear-spoiler-with-led-stop-lamp.webp",
+      "thumb": "/images/models/seltos/exterior-rear-spoiler-with-led-stop-lamp-sm.webp",
+      "title": "Rear spoiler with LED stop lamp",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
+     },
+     {
+      "full": "/images/models/seltos/exterior-door-garnish.webp",
+      "thumb": "/images/models/seltos/exterior-door-garnish-sm.webp",
+      "title": "Door garnish",
+      "caption": "",
+      "w": 560,
+      "h": 315
+     },
+     {
+      "full": "/images/models/seltos/exterior-side.webp",
+      "thumb": "/images/models/seltos/exterior-side-sm.webp",
+      "title": "Side",
+      "caption": "",
+      "w": 560,
+      "h": 315
+     },
+     {
+      "full": "/images/models/seltos/exterior-rear-view.webp",
+      "thumb": "/images/models/seltos/exterior-rear-view-sm.webp",
+      "title": "Rear view",
+      "caption": "",
+      "w": 560,
+      "h": 315
+     },
+     {
+      "full": "/images/models/seltos/exterior-x-line-front.webp",
+      "thumb": "/images/models/seltos/exterior-x-line-front-sm.webp",
+      "title": "X-Line front",
+      "caption": "",
+      "w": 560,
+      "h": 315
+     },
+     {
+      "full": "/images/models/seltos/exterior-x-line.webp",
+      "thumb": "/images/models/seltos/exterior-x-line-sm.webp",
+      "title": "X-Line",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/seltos/exterior-x-line-top-view.webp",
+      "thumb": "/images/models/seltos/exterior-x-line-top-view-sm.webp",
+      "title": "X-Line top view",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/seltos/exterior-x-line-tail-lamps.webp",
+      "thumb": "/images/models/seltos/exterior-x-line-tail-lamps-sm.webp",
+      "title": "X-Line tail lamps",
+      "caption": "",
+      "w": 560,
+      "h": 315
      }
     ]
    },
@@ -969,49 +1066,49 @@
     "type": "colors",
     "colors": [
      {
-      "name": "Pewter Olive",
-      "swatch": "#094409",
-      "image": "/wp-content/uploads/2023/10/08-d.png"
+      "name": "Frost Blue",
+      "swatch": "#6b8ca3",
+      "image": "/images/models/seltos/colour-frost-blue.webp"
+     },
+     {
+      "name": "Ivory Silver Gloss",
+      "swatch": "#b9b8b3",
+      "image": "/images/models/seltos/colour-ivory-silver-gloss.webp"
      },
      {
       "name": "Imperial Blue",
       "swatch": "#0b2058",
-      "image": "/wp-content/uploads/2023/10/08-d-1.png"
+      "image": "/images/models/seltos/colour-imperial-blue.webp"
      },
      {
-      "name": "Intense Red",
-      "swatch": "#ad0404",
-      "image": "/wp-content/uploads/2023/10/08-d-2.png"
-     },
-     {
-      "name": "Glacier White Pearl",
-      "swatch": "#e4e0e0",
-      "image": "/wp-content/uploads/2023/10/08-d-3.png"
-     },
-     {
-      "name": "Gravity Grey",
-      "swatch": "#373b3b",
-      "image": "/wp-content/uploads/2023/10/08-d-4.png"
+      "name": "Morning Haze",
+      "swatch": "#a9bcb4",
+      "image": "/images/models/seltos/colour-morning-haze.webp"
      },
      {
       "name": "Aurora Black Pearl",
       "swatch": "#000",
-      "image": "/wp-content/uploads/2023/10/08-d-5.png"
+      "image": "/images/models/seltos/colour-aurora-black-pearl.webp"
      },
      {
-      "name": "Sparkling Silver",
-      "swatch": "#d1d2d1",
-      "image": "/wp-content/uploads/2023/10/08-d-6.png"
+      "name": "Gravity Gray",
+      "swatch": "#373b3b",
+      "image": "/images/models/seltos/colour-gravity-gray.webp"
      },
      {
-      "name": "Glacier White Pearl + Aurora Black Pearl",
-      "swatch": "linear-gradient(106deg, rgba(2,0,36,1) 50%, #e4e0e0 50%)",
-      "image": "/wp-content/uploads/2023/10/08-d-7.png"
+      "name": "Magma Red",
+      "swatch": "#8f1016",
+      "image": "/images/models/seltos/colour-magma-red.webp"
      },
      {
-      "name": "Intense Red + Aurora Black Pearl",
-      "swatch": "linear-gradient(106deg, rgba(2,0,36,1) 50%, rgba(150,4,4,1) 50%)",
-      "image": "/wp-content/uploads/2023/10/08-d-8.png"
+      "name": "Pewter Olive",
+      "swatch": "#2f3a2a",
+      "image": "/images/models/seltos/colour-pewter-olive.webp"
+     },
+     {
+      "name": "Glacier White Pearl",
+      "swatch": "#e4e0e0",
+      "image": "/images/models/seltos/colour-glacier-white-pearl.webp"
      }
     ],
     "specLink": "/kia-seltos-specifications-hte/"
@@ -1021,161 +1118,142 @@
     "label": "Seltos Interior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-11.jpg",
+      "src": "/images/models/seltos/interior-slide-1.webp",
       "caption": "Interior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Interior-Metadata-2.jpg",
+      "src": "/images/models/seltos/interior-slide-2.webp",
       "caption": "Interior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Interior-Metadata-3.jpg",
-      "caption": ""
+      "src": "/images/models/seltos/interior-slide-3.webp",
+      "caption": "Interior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Interior-Metadata-1.jpg",
-      "caption": ""
+      "src": "/images/models/seltos/interior-slide-4.webp",
+      "caption": "Interior"
+     },
+     {
+      "src": "/images/models/seltos/interior-slide-5.webp",
+      "caption": "Interior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Seltos Interior",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-01_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-01_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-dashboard-and-front-seats.webp",
+      "thumb": "/images/models/seltos/interior-dashboard-and-front-seats-sm.webp",
+      "title": "Dashboard and front seats",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-02_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-02_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-64-colour-ambient-lighting.webp",
+      "thumb": "/images/models/seltos/interior-64-colour-ambient-lighting-sm.webp",
+      "title": "64-colour ambient lighting",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-03_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-03_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-steering-wheel.webp",
+      "thumb": "/images/models/seltos/interior-steering-wheel-sm.webp",
+      "title": "Steering wheel",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-04_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-04_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-infotainment-screen.webp",
+      "thumb": "/images/models/seltos/interior-infotainment-screen-sm.webp",
+      "title": "Infotainment screen",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-05_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-05_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-digital-cluster.webp",
+      "thumb": "/images/models/seltos/interior-digital-cluster-sm.webp",
+      "title": "Digital cluster",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-07_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-07_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-dual-zone-climate-control.webp",
+      "thumb": "/images/models/seltos/interior-dual-zone-climate-control-sm.webp",
+      "title": "Dual zone climate control",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-09_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-09_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-front-seats.webp",
+      "thumb": "/images/models/seltos/interior-front-seats-sm.webp",
+      "title": "Front seats",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-10_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-10_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-first-and-second-row.webp",
+      "thumb": "/images/models/seltos/interior-first-and-second-row-sm.webp",
+      "title": "First and second row",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-11_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-11_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-x-line-first-and-second-row.webp",
+      "thumb": "/images/models/seltos/interior-x-line-first-and-second-row-sm.webp",
+      "title": "X-Line first and second row",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-12_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-12_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-second-row-space.webp",
+      "thumb": "/images/models/seltos/interior-second-row-space-sm.webp",
+      "title": "Second row space",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-14_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-14_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-60-40-split-second-row.webp",
+      "thumb": "/images/models/seltos/interior-60-40-split-second-row-sm.webp",
+      "title": "60:40 split second row",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-06_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-rhd-thum-interior-06_result-1-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-centre-console.webp",
+      "thumb": "/images/models/seltos/interior-centre-console-sm.webp",
+      "title": "Centre console",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-08_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-08_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-sliding-cup-holder.webp",
+      "thumb": "/images/models/seltos/interior-sliding-cup-holder-sm.webp",
+      "title": "Sliding cup holder",
       "caption": "",
-      "w": 275,
-      "h": 300
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-13_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-seltos-sp2i-20my-thum-interior-13_result-275x300.png",
-      "title": "",
+      "full": "/images/models/seltos/interior-overhead-console-with-led-lights.webp",
+      "thumb": "/images/models/seltos/interior-overhead-console-with-led-lights-sm.webp",
+      "title": "Overhead console with LED lights",
       "caption": "",
-      "w": 275,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/Seltos-RoomForEverything-weekend_trips-new_result.jpg",
-      "thumb": "/wp-content/uploads/2021/06/Seltos-RoomForEverything-weekend_trips-new_result-184x300.jpg",
-      "title": "",
-      "caption": "",
-      "w": 184,
-      "h": 300
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/seltos-safety-tpms-00_result.png",
-      "thumb": "/wp-content/uploads/2021/06/seltos-safety-tpms-00_result-300x150.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 150
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/SELTOS_800x520_3_result.png",
-      "thumb": "/wp-content/uploads/2021/06/SELTOS_800x520_3_result-300x168.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 168
+      "w": 560,
+      "h": 315
      }
     ]
    },
@@ -1184,105 +1262,66 @@
     "label": "Seltos Highlights",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-12.jpg",
+      "src": "/images/models/seltos/highlights-slide-1.webp",
       "caption": "Highlights"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-3.jpg",
+      "src": "/images/models/seltos/highlights-slide-2.webp",
       "caption": "Highlights"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Seltos Highlights",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-highlights-11-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-highlights-11-w_result-1-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/highlights-wireless-smartphone-charger.webp",
+      "thumb": "/images/models/seltos/highlights-wireless-smartphone-charger-sm.webp",
+      "title": "Wireless smartphone charger",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-01-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-01-w_result-1-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/highlights-ventilated-front-seats.webp",
+      "thumb": "/images/models/seltos/highlights-ventilated-front-seats-sm.webp",
+      "title": "Ventilated front seats",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-02-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-02-w_result-1-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/highlights-10-way-power-driver-seat.webp",
+      "thumb": "/images/models/seltos/highlights-10-way-power-driver-seat-sm.webp",
+      "title": "10-way power driver seat",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-03-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-03-w_result-1-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/highlights-centre-console-with-armrest.webp",
+      "thumb": "/images/models/seltos/highlights-centre-console-with-armrest-sm.webp",
+      "title": "Centre console with armrest",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-04-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-04-w_result-1-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/highlights-tailgate-and-luggage-space.webp",
+      "thumb": "/images/models/seltos/highlights-tailgate-and-luggage-space-sm.webp",
+      "title": "Tailgate and luggage space",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-05-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-05-w_result-1-300x225.png",
-      "title": "",
+      "full": "/images/models/seltos/highlights-panoramic-sunroof-open.webp",
+      "thumb": "/images/models/seltos/highlights-panoramic-sunroof-open-sm.webp",
+      "title": "Panoramic sunroof open",
       "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-06-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-06-w_result-1-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-07-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-07-w_result-1-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-08-w_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-08-w_result-1-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-09-w_result-2.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-highlights-09-w_result-2-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/SP2i_20MY_GE_RHD_Sound_Mode_Lamp_DI_960x720_result.png",
-      "thumb": "/wp-content/uploads/2021/06/SP2i_20MY_GE_RHD_Sound_Mode_Lamp_DI_960x720_result-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      }
     ]
    },
@@ -1291,17 +1330,14 @@
     "label": "Seltos Performance",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-13.jpg",
-      "caption": "Performance"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/Seltos-Metadata-22.jpg",
+      "src": "/images/models/seltos/performance-slide-1.webp",
       "caption": "Performance"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Seltos Performance",
     "items": [
      {
       "full": "/wp-content/uploads/2021/06/Asset-4.png",
@@ -1330,79 +1366,62 @@
     ]
    },
    {
+    "type": "slider",
+    "label": "Seltos Safety",
+    "slides": [
+     {
+      "src": "/images/models/seltos/safety-slide-1.webp",
+      "caption": "Safety"
+     },
+     {
+      "src": "/images/models/seltos/safety-slide-2.webp",
+      "caption": "Safety"
+     }
+    ]
+   },
+   {
     "type": "gallery",
+    "label": "Seltos Safety",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/seltos_safety_airbags_new_result.png",
-      "thumb": "/wp-content/uploads/2021/06/seltos_safety_airbags_new_result-300x150.png",
-      "title": "",
+      "full": "/images/models/seltos/safety-airbags.webp",
+      "thumb": "/images/models/seltos/safety-airbags-sm.webp",
+      "title": "Airbags",
       "caption": "",
-      "w": 300,
-      "h": 150
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/seltos-safety-structure_result.png",
-      "thumb": "/wp-content/uploads/2021/06/seltos-safety-structure_result-300x150.png",
-      "title": "",
+      "full": "/images/models/seltos/safety-front-collision-warning-and-avoidance.webp",
+      "thumb": "/images/models/seltos/safety-front-collision-warning-and-avoidance-sm.webp",
+      "title": "Front collision warning and avoidance",
       "caption": "",
-      "w": 300,
-      "h": 150
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/seltos-safety-tpms-00_result-1.png",
-      "thumb": "/wp-content/uploads/2021/06/seltos-safety-tpms-00_result-1-300x150.png",
-      "title": "",
+      "full": "/images/models/seltos/safety-lane-keeping-assist.webp",
+      "thumb": "/images/models/seltos/safety-lane-keeping-assist-sm.webp",
+      "title": "Lane Keeping Assist",
       "caption": "",
-      "w": 300,
-      "h": 150
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/seltos-safety-wheeldiscbrakes-01_result.png",
-      "thumb": "/wp-content/uploads/2021/06/seltos-safety-wheeldiscbrakes-01_result-300x150.png",
-      "title": "",
+      "full": "/images/models/seltos/safety-smart-cruise-control-with-stop-and-go.webp",
+      "thumb": "/images/models/seltos/safety-smart-cruise-control-with-stop-and-go-sm.webp",
+      "title": "Smart cruise control with stop and go",
       "caption": "",
-      "w": 300,
-      "h": 150
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2021/06/Hill-Assit-Control.png",
-      "thumb": "/wp-content/uploads/2021/06/Hill-Assit-Control-300x139.png",
-      "title": "",
+      "full": "/images/models/seltos/safety-high-beam-assist.webp",
+      "thumb": "/images/models/seltos/safety-high-beam-assist-sm.webp",
+      "title": "High Beam Assist",
       "caption": "",
-      "w": 300,
-      "h": 139
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/Seltos-Electronic-Stablility-control.jpg",
-      "thumb": "/wp-content/uploads/2021/06/Seltos-Electronic-Stablility-control-300x138.jpg",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 138
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-safety-02-w_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-safety-02-w_result-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-safety-04-w_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-safety-04-w_result-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
-     },
-     {
-      "full": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-safety-05-w_result.png",
-      "thumb": "/wp-content/uploads/2021/06/kia-pop-seltos-sp2i-20my-rhd-safety-05-w_result-300x225.png",
-      "title": "",
-      "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      }
     ]
    },
@@ -1471,7 +1490,7 @@
  {
   "slug": "sonet",
   "name": "Sonet",
-  "thumb": "/wp-content/uploads/2019/06/Sonet-2021.jpg",
+  "thumb": "/images/models/sonet/thumb.webp",
   "group": "all",
   "title": "Sonet - Kia Bhutan",
   "blocks": [
@@ -1480,65 +1499,98 @@
     "label": "Sonet Exterior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Sonet-Exterior-Metaslider.jpg",
+      "src": "/images/models/sonet/exterior-slide-1.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Sonet-Exterior-Metaslider-2.jpg",
+      "src": "/images/models/sonet/exterior-slide-2.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Sonet-Exterior-Metaslider-3.jpg",
+      "src": "/images/models/sonet/exterior-slide-3.webp",
       "caption": "Exterior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Sonet-Exterior-Metaslider-4.jpg",
+      "src": "/images/models/sonet/exterior-slide-4.webp",
       "caption": "Exterior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sonet Exterior",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/KiaSonetExt-02_result.png",
-      "thumb": "/wp-content/uploads/2021/06/KiaSonetExt-02_result-300x169.png",
-      "title": "",
+      "full": "/images/models/sonet/exterior-front.webp",
+      "thumb": "/images/models/sonet/exterior-front-sm.webp",
+      "title": "Front",
       "caption": "",
-      "w": 300,
-      "h": 169
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/KiaSonetExt-06_result.png",
-      "thumb": "/wp-content/uploads/2021/06/KiaSonetExt-06_result-300x225.png",
-      "title": "",
+      "full": "/images/models/sonet/exterior-rear.webp",
+      "thumb": "/images/models/sonet/exterior-rear-sm.webp",
+      "title": "Rear",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/KiaSonetExt-07_result.png",
-      "thumb": "/wp-content/uploads/2021/06/KiaSonetExt-07_result-300x225.png",
-      "title": "",
+      "full": "/images/models/sonet/exterior-side.webp",
+      "thumb": "/images/models/sonet/exterior-side-sm.webp",
+      "title": "Side",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/KiaSonetExt-08_result.png",
-      "thumb": "/wp-content/uploads/2021/06/KiaSonetExt-08_result-300x225.png",
-      "title": "",
+      "full": "/images/models/sonet/exterior-rear-view.webp",
+      "thumb": "/images/models/sonet/exterior-rear-view-sm.webp",
+      "title": "Rear view",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/KiaSonetExt-10_result.png",
-      "thumb": "/wp-content/uploads/2021/06/KiaSonetExt-10_result-300x225.png",
-      "title": "",
+      "full": "/images/models/sonet/exterior-front-grille.webp",
+      "thumb": "/images/models/sonet/exterior-front-grille-sm.webp",
+      "title": "Front grille",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/sonet/exterior-led-headlamps.webp",
+      "thumb": "/images/models/sonet/exterior-led-headlamps-sm.webp",
+      "title": "LED headlamps",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/sonet/exterior-led-tail-lamps.webp",
+      "thumb": "/images/models/sonet/exterior-led-tail-lamps-sm.webp",
+      "title": "LED tail lamps",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/sonet/exterior-alloy-wheels.webp",
+      "thumb": "/images/models/sonet/exterior-alloy-wheels-sm.webp",
+      "title": "Alloy wheels",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/sonet/exterior-electric-sunroof.webp",
+      "thumb": "/images/models/sonet/exterior-electric-sunroof-sm.webp",
+      "title": "Electric sunroof",
+      "caption": "",
+      "w": 560,
+      "h": 339
      }
     ]
    },
@@ -1548,42 +1600,42 @@
      {
       "name": "Intense Red",
       "swatch": "#ad0404",
-      "image": "/wp-content/uploads/2023/10/08-d-9.png"
+      "image": "/images/models/sonet/colour-intense-red.webp"
      },
      {
       "name": "Imperial Blue",
       "swatch": "#0b2058",
-      "image": "/wp-content/uploads/2023/10/08-d-10.png"
+      "image": "/images/models/sonet/colour-imperial-blue.webp"
      },
      {
-      "name": "Gravity Grey",
+      "name": "Pewter Olive",
+      "swatch": "#3b4630",
+      "image": "/images/models/sonet/colour-pewter-olive.webp"
+     },
+     {
+      "name": "Gravity Gray",
       "swatch": "#373b3b",
-      "image": "/wp-content/uploads/2023/10/08-d-11.png"
+      "image": "/images/models/sonet/colour-gravity-gray.webp"
      },
      {
       "name": "Aurora Black Pearl",
       "swatch": "#000",
-      "image": "/wp-content/uploads/2023/10/08-d-12.png"
+      "image": "/images/models/sonet/colour-aurora-black-pearl.webp"
      },
      {
       "name": "Sparkling Silver",
       "swatch": "#D1D2D1",
-      "image": "/wp-content/uploads/2023/10/08-d-13.png"
+      "image": "/images/models/sonet/colour-sparkling-silver.webp"
      },
      {
       "name": "Glacier White Pearl",
       "swatch": "#e4e0e0",
-      "image": "/wp-content/uploads/2023/10/08-d-14.png"
+      "image": "/images/models/sonet/colour-glacier-white-pearl.webp"
      },
      {
-      "name": "Intense Red + Aurora Black Pearl",
-      "swatch": "linear-gradient(106deg, rgba(2,0,36,1) 50%, rgba(150,4,4,1) 50%)",
-      "image": "/wp-content/uploads/2023/10/08-d-15.png"
-     },
-     {
-      "name": "Glacier White Pearl + Aurora Black Pearl",
-      "swatch": "linear-gradient(106deg, rgba(2,0,36,1) 50%, #e4e0e0 50%)",
-      "image": "/wp-content/uploads/2023/10/08-d-16.png"
+      "name": "Clear White",
+      "swatch": "#f7f7f5",
+      "image": "/images/models/sonet/colour-clear-white.webp"
      }
     ],
     "specLink": "/kia-sonet-specifications-hte/"
@@ -1593,85 +1645,104 @@
     "label": "Sonet Interior",
     "slides": [
      {
-      "src": "/wp-content/uploads/2021/06/Sonet-Interior-Metadata-3.jpg",
+      "src": "/images/models/sonet/interior-slide-1.webp",
       "caption": "Interior"
      },
      {
-      "src": "/wp-content/uploads/2021/06/Sonet-Interior-Metadata-2.jpg",
-      "caption": "Interior"
-     },
-     {
-      "src": "/wp-content/uploads/2021/06/Sonet-Interior-Metadata-1-1.jpg",
+      "src": "/images/models/sonet/interior-slide-2.webp",
       "caption": "Interior"
      }
     ]
    },
    {
     "type": "gallery",
+    "label": "Sonet Interior",
     "items": [
      {
-      "full": "/wp-content/uploads/2021/06/bose-7-spekr-d_result.png",
-      "thumb": "/wp-content/uploads/2021/06/bose-7-spekr-d_result-300x300.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-black-and-brown-leatherette-seats.webp",
+      "thumb": "/images/models/sonet/interior-black-and-brown-leatherette-seats-sm.webp",
+      "title": "Black and brown leatherette seats",
       "caption": "",
-      "w": 300,
-      "h": 300
+      "w": 560,
+      "h": 448
      },
      {
-      "full": "/wp-content/uploads/2021/06/sonet_800x520_1_result.png",
-      "thumb": "/wp-content/uploads/2021/06/sonet_800x520_1_result-300x195.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-semi-leatherette-seats.webp",
+      "thumb": "/images/models/sonet/interior-semi-leatherette-seats-sm.webp",
+      "title": "Semi leatherette seats",
       "caption": "",
-      "w": 300,
-      "h": 195
+      "w": 560,
+      "h": 448
      },
      {
-      "full": "/wp-content/uploads/2021/06/sonet_800x520_2_result.png",
-      "thumb": "/wp-content/uploads/2021/06/sonet_800x520_2_result-300x195.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-infotainment-screen.webp",
+      "thumb": "/images/models/sonet/interior-infotainment-screen-sm.webp",
+      "title": "Infotainment screen",
       "caption": "",
-      "w": 300,
-      "h": 195
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/sonet_800x520_5_result.png",
-      "thumb": "/wp-content/uploads/2021/06/sonet_800x520_5_result-300x195.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-digital-cluster.webp",
+      "thumb": "/images/models/sonet/interior-digital-cluster-sm.webp",
+      "title": "Digital cluster",
       "caption": "",
-      "w": 300,
-      "h": 195
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/sonet-tpm-d-2_result.png",
-      "thumb": "/wp-content/uploads/2021/06/sonet-tpm-d-2_result-300x150.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-ambient-lighting.webp",
+      "thumb": "/images/models/sonet/interior-ambient-lighting-sm.webp",
+      "title": "Ambient lighting",
       "caption": "",
-      "w": 300,
-      "h": 150
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/KiaSonet-StudioShoot-15_result.png",
-      "thumb": "/wp-content/uploads/2021/06/KiaSonet-StudioShoot-15_result-300x225.png",
-      "title": "First-In-Segment",
+      "full": "/images/models/sonet/interior-climate-control.webp",
+      "thumb": "/images/models/sonet/interior-climate-control-sm.webp",
+      "title": "Climate control",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/sonet-interior-1_result.png",
-      "thumb": "/wp-content/uploads/2021/06/sonet-interior-1_result-300x194.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-gear-selector.webp",
+      "thumb": "/images/models/sonet/interior-gear-selector-sm.webp",
+      "title": "Gear selector",
       "caption": "",
-      "w": 300,
-      "h": 194
+      "w": 560,
+      "h": 373
      },
      {
-      "full": "/wp-content/uploads/2021/06/Asset-2.png",
-      "thumb": "/wp-content/uploads/2021/06/Asset-2-300x133.png",
-      "title": "",
+      "full": "/images/models/sonet/interior-usb-ports.webp",
+      "thumb": "/images/models/sonet/interior-usb-ports-sm.webp",
+      "title": "USB ports",
       "caption": "",
-      "w": 300,
-      "h": 133
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/sonet/interior-luggage-space.webp",
+      "thumb": "/images/models/sonet/interior-luggage-space-sm.webp",
+      "title": "Luggage space",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Sonet Safety",
+    "slides": [
+     {
+      "src": "/images/models/sonet/safety-slide-1.webp",
+      "caption": "Safety"
+     },
+     {
+      "src": "/images/models/sonet/safety-slide-2.webp",
+      "caption": "Safety"
      }
     ]
    },
@@ -1687,76 +1758,578 @@
  {
   "slug": "carens",
   "name": "Carens",
-  "thumb": "/wp-content/uploads/2019/06/07-d.png",
+  "thumb": "/images/models/carens/thumb.webp",
   "group": "new",
   "title": "Carens - Kia Bhutan",
   "blocks": [
    {
+    "type": "slider",
+    "label": "Carens Exterior",
+    "slides": [
+     {
+      "src": "/images/models/carens/exterior-slide-1.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carens/exterior-slide-2.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carens/exterior-slide-3.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carens/exterior-slide-4.webp",
+      "caption": "Exterior"
+     }
+    ]
+   },
+   {
     "type": "gallery",
+    "label": "Carens Exterior",
     "items": [
      {
-      "full": "/wp-content/uploads/2022/03/Asset-8.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-8-300x185.png",
-      "title": "",
+      "full": "/images/models/carens/exterior-led-headlamps.webp",
+      "thumb": "/images/models/carens/exterior-led-headlamps-sm.webp",
+      "title": "LED headlamps",
       "caption": "",
-      "w": 300,
-      "h": 185
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-5.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-5-300x137.png",
-      "title": "",
+      "full": "/images/models/carens/exterior-ice-cube-led-headlamps.webp",
+      "thumb": "/images/models/carens/exterior-ice-cube-led-headlamps-sm.webp",
+      "title": "Ice Cube LED headlamps",
       "caption": "",
-      "w": 300,
-      "h": 137
+      "w": 560,
+      "h": 320
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-2.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-2-300x225.png",
-      "title": "",
+      "full": "/images/models/carens/exterior-led-tail-lamps.webp",
+      "thumb": "/images/models/carens/exterior-led-tail-lamps-sm.webp",
+      "title": "LED tail lamps",
       "caption": "",
-      "w": 300,
-      "h": 225
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-6.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-6-300x137.png",
-      "title": "",
+      "full": "/images/models/carens/exterior-alloy-wheels.webp",
+      "thumb": "/images/models/carens/exterior-alloy-wheels-sm.webp",
+      "title": "Alloy wheels",
       "caption": "",
-      "w": 300,
-      "h": 137
+      "w": 560,
+      "h": 420
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-4.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-4-300x130.png",
-      "title": "",
+      "full": "/images/models/carens/exterior-dual-tone-alloy-wheels.webp",
+      "thumb": "/images/models/carens/exterior-dual-tone-alloy-wheels-sm.webp",
+      "title": "Dual tone alloy wheels",
       "caption": "",
-      "w": 300,
-      "h": 130
+      "w": 560,
+      "h": 315
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Carens Interior",
+    "slides": [
+     {
+      "src": "/images/models/carens/interior-slide-1.webp",
+      "caption": "Interior"
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-3.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-3-300x196.png",
-      "title": "",
+      "src": "/images/models/carens/interior-slide-2.webp",
+      "caption": "Interior"
+     }
+    ]
+   },
+   {
+    "type": "gallery",
+    "label": "Carens Interior",
+    "items": [
+     {
+      "full": "/images/models/carens/interior-panoramic-display.webp",
+      "thumb": "/images/models/carens/interior-panoramic-display-sm.webp",
+      "title": "Panoramic display",
       "caption": "",
-      "w": 300,
-      "h": 196
+      "w": 560,
+      "h": 420
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-7.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-7-300x141.png",
-      "title": "",
+      "full": "/images/models/carens/interior-ventilated-front-seats.webp",
+      "thumb": "/images/models/carens/interior-ventilated-front-seats-sm.webp",
+      "title": "Ventilated front seats",
       "caption": "",
-      "w": 300,
-      "h": 141
+      "w": 560,
+      "h": 315
      },
      {
-      "full": "/wp-content/uploads/2022/03/Asset-1.png",
-      "thumb": "/wp-content/uploads/2022/03/Asset-1-300x141.png",
-      "title": "",
+      "full": "/images/models/carens/interior-powered-driver-seat.webp",
+      "thumb": "/images/models/carens/interior-powered-driver-seat-sm.webp",
+      "title": "Powered driver seat",
       "caption": "",
-      "w": 300,
-      "h": 141
+      "w": 560,
+      "h": 560
+     },
+     {
+      "full": "/images/models/carens/interior-beige-seats.webp",
+      "thumb": "/images/models/carens/interior-beige-seats-sm.webp",
+      "title": "Beige seats",
+      "caption": "",
+      "w": 560,
+      "h": 685
+     },
+     {
+      "full": "/images/models/carens/interior-black-seats.webp",
+      "thumb": "/images/models/carens/interior-black-seats-sm.webp",
+      "title": "Black seats",
+      "caption": "",
+      "w": 560,
+      "h": 687
+     },
+     {
+      "full": "/images/models/carens/interior-roof-air-vents.webp",
+      "thumb": "/images/models/carens/interior-roof-air-vents-sm.webp",
+      "title": "Roof air vents",
+      "caption": "",
+      "w": 560,
+      "h": 315
+     },
+     {
+      "full": "/images/models/carens/interior-sunroof.webp",
+      "thumb": "/images/models/carens/interior-sunroof-sm.webp",
+      "title": "Sunroof",
+      "caption": "",
+      "w": 560,
+      "h": 420
+     },
+     {
+      "full": "/images/models/carens/interior-wireless-charger.webp",
+      "thumb": "/images/models/carens/interior-wireless-charger-sm.webp",
+      "title": "Wireless charger",
+      "caption": "",
+      "w": 560,
+      "h": 364
+     },
+     {
+      "full": "/images/models/carens/interior-console-controls.webp",
+      "thumb": "/images/models/carens/interior-console-controls-sm.webp",
+      "title": "Console controls",
+      "caption": "",
+      "w": 560,
+      "h": 420
+     },
+     {
+      "full": "/images/models/carens/interior-automatic-transmission.webp",
+      "thumb": "/images/models/carens/interior-automatic-transmission-sm.webp",
+      "title": "Automatic transmission",
+      "caption": "",
+      "w": 560,
+      "h": 315
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Carens Safety",
+    "slides": [
+     {
+      "src": "/images/models/carens/safety-slide-1.webp",
+      "caption": "Safety"
+     },
+     {
+      "src": "/images/models/carens/safety-slide-2.webp",
+      "caption": "Safety"
+     },
+     {
+      "src": "/images/models/carens/safety-slide-3.webp",
+      "caption": "Safety"
+     }
+    ]
+   },
+   {
+    "type": "gallery",
+    "label": "Carens Safety",
+    "items": [
+     {
+      "full": "/images/models/carens/safety-lane-keeping-assist.webp",
+      "thumb": "/images/models/carens/safety-lane-keeping-assist-sm.webp",
+      "title": "Lane Keeping Assist",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     }
+    ]
+   },
+   {
+    "type": "dimensions",
+    "image": "/images/models/carens/dimensions.webp",
+    "alt": "Carens dimensions",
+    "rows": [
+     [
+      "Overall length",
+      "4,550"
+     ],
+     [
+      "Overall width",
+      "1,800"
+     ],
+     [
+      "Overall height",
+      "1,708"
+     ],
+     [
+      "Wheelbase",
+      "2,780"
+     ]
+    ],
+    "note": "All information and illustrations are based on data available at the time of publication and subject to change without notice. Contact your local Kia dealer for current information."
+   }
+  ]
+ },
+ {
+  "slug": "carnival",
+  "name": "Carnival",
+  "thumb": "/images/models/carnival/thumb.webp",
+  "group": "new",
+  "title": "Carnival - Kia Bhutan",
+  "blocks": [
+   {
+    "type": "slider",
+    "label": "Carnival Exterior",
+    "slides": [
+     {
+      "src": "/images/models/carnival/exterior-slide-1.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carnival/exterior-slide-2.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carnival/exterior-slide-3.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carnival/exterior-slide-4.webp",
+      "caption": "Exterior"
+     },
+     {
+      "src": "/images/models/carnival/exterior-slide-5.webp",
+      "caption": "Exterior"
+     }
+    ]
+   },
+   {
+    "type": "gallery",
+    "label": "Carnival Exterior",
+    "items": [
+     {
+      "full": "/images/models/carnival/exterior-front.webp",
+      "thumb": "/images/models/carnival/exterior-front-sm.webp",
+      "title": "Front",
+      "caption": "",
+      "w": 560,
+      "h": 256
+     },
+     {
+      "full": "/images/models/carnival/exterior-rear.webp",
+      "thumb": "/images/models/carnival/exterior-rear-sm.webp",
+      "title": "Rear",
+      "caption": "",
+      "w": 560,
+      "h": 256
+     },
+     {
+      "full": "/images/models/carnival/exterior-side.webp",
+      "thumb": "/images/models/carnival/exterior-side-sm.webp",
+      "title": "Side",
+      "caption": "",
+      "w": 560,
+      "h": 256
+     },
+     {
+      "full": "/images/models/carnival/exterior-front-grille.webp",
+      "thumb": "/images/models/carnival/exterior-front-grille-sm.webp",
+      "title": "Front grille",
+      "caption": "",
+      "w": 560,
+      "h": 198
+     },
+     {
+      "full": "/images/models/carnival/exterior-led-projection-headlamps.webp",
+      "thumb": "/images/models/carnival/exterior-led-projection-headlamps-sm.webp",
+      "title": "LED projection headlamps",
+      "caption": "",
+      "w": 560,
+      "h": 450
+     },
+     {
+      "full": "/images/models/carnival/exterior-led-rear-lamps.webp",
+      "thumb": "/images/models/carnival/exterior-led-rear-lamps-sm.webp",
+      "title": "LED rear lamps",
+      "caption": "",
+      "w": 560,
+      "h": 385
+     },
+     {
+      "full": "/images/models/carnival/exterior-alloy-wheels.webp",
+      "thumb": "/images/models/carnival/exterior-alloy-wheels-sm.webp",
+      "title": "Alloy wheels",
+      "caption": "",
+      "w": 560,
+      "h": 409
+     },
+     {
+      "full": "/images/models/carnival/exterior-rear-skid-plate.webp",
+      "thumb": "/images/models/carnival/exterior-rear-skid-plate-sm.webp",
+      "title": "Rear skid plate",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/carnival/exterior-black-high-glossy-door-frame-garnish.webp",
+      "thumb": "/images/models/carnival/exterior-black-high-glossy-door-frame-garnish-sm.webp",
+      "title": "Black high glossy door frame garnish",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Carnival Interior",
+    "slides": [
+     {
+      "src": "/images/models/carnival/interior-slide-1.webp",
+      "caption": "Interior"
+     },
+     {
+      "src": "/images/models/carnival/interior-slide-2.webp",
+      "caption": "Interior"
+     },
+     {
+      "src": "/images/models/carnival/interior-slide-3.webp",
+      "caption": "Interior"
+     },
+     {
+      "src": "/images/models/carnival/interior-slide-4.webp",
+      "caption": "Interior"
+     }
+    ]
+   },
+   {
+    "type": "gallery",
+    "label": "Carnival Interior",
+    "items": [
+     {
+      "full": "/images/models/carnival/interior-12-3-inch-cluster.webp",
+      "thumb": "/images/models/carnival/interior-12-3-inch-cluster-sm.webp",
+      "title": "12.3-inch cluster",
+      "caption": "",
+      "w": 560,
+      "h": 431
+     },
+     {
+      "full": "/images/models/carnival/interior-mood-lighting.webp",
+      "thumb": "/images/models/carnival/interior-mood-lighting-sm.webp",
+      "title": "Mood lighting",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/carnival/interior-driver-seat.webp",
+      "thumb": "/images/models/carnival/interior-driver-seat-sm.webp",
+      "title": "Driver seat",
+      "caption": "",
+      "w": 560,
+      "h": 369
+     },
+     {
+      "full": "/images/models/carnival/interior-leather-seats.webp",
+      "thumb": "/images/models/carnival/interior-leather-seats-sm.webp",
+      "title": "Leather seats",
+      "caption": "",
+      "w": 560,
+      "h": 370
+     },
+     {
+      "full": "/images/models/carnival/interior-integrated-memory-seats.webp",
+      "thumb": "/images/models/carnival/interior-integrated-memory-seats-sm.webp",
+      "title": "Integrated memory seats",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/carnival/interior-shift-dial-and-cup-holders.webp",
+      "thumb": "/images/models/carnival/interior-shift-dial-and-cup-holders-sm.webp",
+      "title": "Shift dial and cup holders",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/carnival/interior-centre-console-storage.webp",
+      "thumb": "/images/models/carnival/interior-centre-console-storage-sm.webp",
+      "title": "Centre console storage",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/carnival/interior-usb-c-chargers.webp",
+      "thumb": "/images/models/carnival/interior-usb-c-chargers-sm.webp",
+      "title": "USB-C chargers",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/carnival/interior-second-row-seat-belt-buckle-light.webp",
+      "thumb": "/images/models/carnival/interior-second-row-seat-belt-buckle-light-sm.webp",
+      "title": "Second row seat belt buckle light",
+      "caption": "",
+      "w": 560,
+      "h": 369
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Carnival Highlights",
+    "slides": [
+     {
+      "src": "/images/models/carnival/highlights-slide-1.webp",
+      "caption": "Highlights"
+     },
+     {
+      "src": "/images/models/carnival/highlights-slide-2.webp",
+      "caption": "Highlights"
+     }
+    ]
+   },
+   {
+    "type": "gallery",
+    "label": "Carnival Highlights",
+    "items": [
+     {
+      "full": "/images/models/carnival/highlights-around-view-monitor.webp",
+      "thumb": "/images/models/carnival/highlights-around-view-monitor-sm.webp",
+      "title": "Around View Monitor",
+      "caption": "",
+      "w": 560,
+      "h": 424
+     },
+     {
+      "full": "/images/models/carnival/highlights-head-up-display.webp",
+      "thumb": "/images/models/carnival/highlights-head-up-display-sm.webp",
+      "title": "Head-up display",
+      "caption": "",
+      "w": 560,
+      "h": 567
+     },
+     {
+      "full": "/images/models/carnival/highlights-fingerprint-authentication.webp",
+      "thumb": "/images/models/carnival/highlights-fingerprint-authentication-sm.webp",
+      "title": "Fingerprint authentication",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     },
+     {
+      "full": "/images/models/carnival/highlights-remote-smart-parking-assist.webp",
+      "thumb": "/images/models/carnival/highlights-remote-smart-parking-assist-sm.webp",
+      "title": "Remote Smart Parking Assist",
+      "caption": "",
+      "w": 560,
+      "h": 353
+     },
+     {
+      "full": "/images/models/carnival/highlights-built-in-cam-2.webp",
+      "thumb": "/images/models/carnival/highlights-built-in-cam-2-sm.webp",
+      "title": "Built-in Cam 2",
+      "caption": "",
+      "w": 560,
+      "h": 374
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Carnival Performance",
+    "slides": [
+     {
+      "src": "/images/models/carnival/performance-slide-1.webp",
+      "caption": "Performance"
+     },
+     {
+      "src": "/images/models/carnival/performance-slide-2.webp",
+      "caption": "Performance"
+     }
+    ]
+   },
+   {
+    "type": "slider",
+    "label": "Carnival Safety",
+    "slides": [
+     {
+      "src": "/images/models/carnival/safety-slide-1.webp",
+      "caption": "Safety"
+     },
+     {
+      "src": "/images/models/carnival/safety-slide-2.webp",
+      "caption": "Safety"
+     }
+    ]
+   },
+   {
+    "type": "gallery",
+    "label": "Carnival Safety",
+    "items": [
+     {
+      "full": "/images/models/carnival/safety-autonomous-emergency-braking.webp",
+      "thumb": "/images/models/carnival/safety-autonomous-emergency-braking-sm.webp",
+      "title": "Autonomous Emergency Braking",
+      "caption": "",
+      "w": 560,
+      "h": 371
+     },
+     {
+      "full": "/images/models/carnival/safety-parking-sensors.webp",
+      "thumb": "/images/models/carnival/safety-parking-sensors-sm.webp",
+      "title": "Parking sensors",
+      "caption": "",
+      "w": 560,
+      "h": 361
+     },
+     {
+      "full": "/images/models/carnival/safety-highway-driving-assist.webp",
+      "thumb": "/images/models/carnival/safety-highway-driving-assist-sm.webp",
+      "title": "Highway Driving Assist",
+      "caption": "",
+      "w": 560,
+      "h": 373
+     },
+     {
+      "full": "/images/models/carnival/safety-rear-cross-traffic-collision-avoidance-assist.webp",
+      "thumb": "/images/models/carnival/safety-rear-cross-traffic-collision-avoidance-assist-sm.webp",
+      "title": "Rear Cross-Traffic Collision-Avoidance Assist",
+      "caption": "",
+      "w": 560,
+      "h": 395
+     },
+     {
+      "full": "/images/models/carnival/safety-haptic-steering-wheel.webp",
+      "thumb": "/images/models/carnival/safety-haptic-steering-wheel-sm.webp",
+      "title": "Haptic steering wheel",
+      "caption": "",
+      "w": 560,
+      "h": 652
      }
     ]
    }

@@ -71,11 +71,21 @@ export const footerLinks = [
 ];
 
 export const heroSlides = [
-  { src: '/wp-content/uploads/2019/06/Landing-Page-Slide-1.jpg', alt: 'The new Seltos — The Badass. Reborn.', model: 'Seltos', href: '/kiabhutan-seltos/' },
-  { src: '/wp-content/uploads/2019/06/Landing-Page-Slide-2.jpg', alt: 'Sonet — Wild by design', model: 'Sonet', href: '/sonet/' },
-  { src: '/wp-content/uploads/2019/06/Landing-Page-Slide-3.png', alt: 'Carens — From a different world', model: 'Carens', href: '/carens/' },
-  { src: '/wp-content/uploads/2019/07/slides-5.jpg', alt: 'Sonet — Wild by Design', model: 'Sonet', href: '/sonet/' },
+  { src: '/images/home/hero-seltos.webp', alt: 'Kia Seltos', model: 'Seltos', href: '/kiabhutan-seltos/', focus: '42%' },
+  { src: '/images/home/hero-sonet.webp', alt: 'Kia Sonet', model: 'Sonet', href: '/sonet/', focus: '60%' },
+  { src: '/images/home/hero-carens.webp', alt: 'Kia Carens', model: 'Carens', href: '/carens/', focus: '45%' },
+  { src: '/images/home/hero-sportage.webp', alt: 'Kia Sportage', model: 'Sportage', href: '/kiabhutan-sportage/', focus: '22%' },
+  { src: '/images/home/hero-carnival.webp', alt: 'Kia Carnival', model: 'Carnival', href: '/carnival/', focus: '18%' },
 ];
+
+/** Horizontal focus of each model page banner, so narrow screens keep the car in view. */
+export const heroFocus: Record<string, string> = {
+  'kiabhutan-sportage': '22%',
+  'kiabhutan-seltos': '42%',
+  sonet: '60%',
+  carens: '45%',
+  carnival: '68%',
+};
 
 /** Normalise a slider label like "sportage exterior" to "Exterior". */
 export function sectionName(label: string) {

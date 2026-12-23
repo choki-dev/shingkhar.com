@@ -50,7 +50,7 @@
   "banner": "/wp-content/uploads/2019/08/Sale.png",
   "html": "",
   "category": "sales",
-  "thumb": "/wp-content/uploads/2019/08/Sale-1110x500.png",
+  "thumb": "/images/sales/seltos.webp",
   "excerpt": ""
  },
  {
@@ -59,7 +59,7 @@
   "banner": "/wp-content/uploads/2019/06/Sonet-Sales.png",
   "html": "",
   "category": "sales",
-  "thumb": "/wp-content/uploads/2019/06/Sonet-Sales-1110x500.png",
+  "thumb": "/images/sales/sonet.webp",
   "excerpt": ""
  },
  {
@@ -68,7 +68,7 @@
   "banner": "/wp-content/uploads/2019/06/Carens-Sales.png",
   "html": "",
   "category": "sales",
-  "thumb": "/wp-content/uploads/2019/06/Carens-Sales-1110x500.png",
+  "thumb": "/images/sales/carens.webp",
   "excerpt": ""
  }
 ]

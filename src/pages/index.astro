@@ -21,7 +21,8 @@ const specLinks: Record<string, string> = {
     <div class="khero__track">
       {heroSlides.map((s, i) => (
         <div class:list={['khero__slide', { 'is-active': i === 0 }]} data-slide data-href={s.href}>
-          <img src={s.src} alt={`Slider ${i + 1}`} width="2000" height="900" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
+          <img src={s.src} alt={s.alt} style={`object-position:${s.focus} center`} width="2000" height="1125" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
+          <p class="khero__name">{s.model}</p>
         </div>
       ))}
     </div>

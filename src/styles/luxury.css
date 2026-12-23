@@ -123,6 +123,7 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .khero__slide.is-active img { animation: kenburns 12s var(--ease-lux) forwards; }
 .khero__slide { transition: opacity 1.4s var(--ease-lux), visibility 1.4s; }
 .khero__bottom { gap: 1.6rem; }
+.khero__name { position: absolute; left: 0; right: 0; bottom: clamp(8.5rem, 20vh, 11rem); z-index: 2; margin: 0; text-align: center; color: #fff; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 300; line-height: 1; letter-spacing: .04em; text-shadow: 0 2px 24px rgba(0, 0, 0, .45); }
 /* Hero fills the whole screen (header floats over it) */
 .khero__track { aspect-ratio: auto; height: 100vh; height: 100svh; min-height: 520px; max-height: none; }
 /* Portrait phones: a full-height crop would cut most of the car off, so use a shorter hero */
@@ -573,7 +574,7 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .mslider__slide { transition: opacity 1s var(--ease-lux), visibility 1s; will-change: opacity; }
 .mslider__slide img { -webkit-user-drag: none; }
 .mslider__slide.is-active { z-index: 1; }
-.colors__stage img { transition: opacity .22s ease, transform .5s var(--ease-lux); }
+.colors__stage img { mix-blend-mode: multiply; transition: opacity .22s ease, transform .5s var(--ease-lux); }
 .colors__stage img.is-switching { opacity: 0; transform: translateX(-10px) scale(.99); }
 .subnav__links { scroll-behavior: smooth; }
 .lightbox { opacity: 0; transition: opacity .3s ease; touch-action: pan-y; }
