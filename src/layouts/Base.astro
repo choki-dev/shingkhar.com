@@ -1,5 +1,4 @@
 ---
-import LiveChat from '../components/LiveChat.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { site, pagesOrigin } from '../data/site';
@@ -64,8 +63,6 @@ const ld = (data: object) => JSON.stringify({ '@context': 'https://schema.org', 
       <button class="lightbox__nav lightbox__nav--next" data-lb-next aria-label="Next image">&#8250;</button>
       <span class="lightbox__count" data-lb-count></span>
     </div>
-
-    <LiveChat />
 
     <script>
       import '../scripts/ui';

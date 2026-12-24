@@ -18,19 +18,18 @@ in a Kia-India-style + Carzone-style layout.
 - `src/data/site.ts` – menu, phones, email, showroom hours, hero slides
 - `public/wp-content/uploads/…` – all images, same paths as the old site (old image links keep working)
 - `src/pages/[slug].astro` – model pages, spec pages and posts on their original URLs
-- `src/api/form.ts` – Contact / Spare Parts / Career form handler (only server route, added for the Cloudflare build)
+- `src/api/form.ts` – Contact / Spare Parts / Career email handler, currently unused (only server route, Cloudflare build)
 
-## Forms (email delivery)
-Forms are sent with the Resend API. In Cloudflare → Worker → Settings → Variables and Secrets set:
-- `RESEND_API_KEY` (secret)
-- `FORM_TO` – e.g. `kiabhutansales@gmail.com` (comma-separate for several)
-- `FORM_FROM` – a sender on a domain verified in Resend, e.g. `Kia Bhutan Website <web@shingkhar.com>`
+## Forms (WhatsApp)
+The Contact, Spare Parts and Career forms open WhatsApp with the details filled in; the visitor
+presses send there. The number is `mobile` in `src/data/site.ts`, also used by the call button beside Send.
+This works on every host. WhatsApp links cannot carry files, so applicants attach their resume in the chat.
 
-Until these are set, forms show "please call or email us".
+`src/api/form.ts` (email through Resend) is still in the Cloudflare build, but the forms no longer use it.
 
 ## GitHub Pages
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site with
 `BASE_PATH=/shingkhar.com` and publishes it to the `gh-pages` branch, served at
 https://choki-dev.github.io/shingkhar.com/.
-That build is fully static: root links are prefixed with `/shingkhar.com`, and the
-`/api/form` route is left out, so the forms only send email on the Cloudflare deployment.
+That build is fully static: root links are prefixed with `/shingkhar.com`, and the unused
+`/api/form` route is left out.

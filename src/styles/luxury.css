@@ -33,7 +33,13 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
   /* Showroom mega menu: full-width panel with large cars (like shingkhar.com) */
   .site-header__inner { position: static; }          /* logo + mega now anchor to the full-width header */
   .mega__inner { max-width: 1800px; padding-block: 1.6rem 2.4rem; gap: 1.2rem; }
-  .mega__panel { grid-template-columns: repeat(4, minmax(0, 440px)); justify-content: center; gap: 1rem; }
+  /* three large cars per row, sized so both rows fit the window height */
+  .mega__panel {
+    --car: max(170px, min(440px, 75vh - 260px, (100vw - 8rem) / 3));
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;
+    width: 100%; max-width: calc(3 * var(--car) + 2rem); margin-inline: auto;
+  }
+  .mega__panel .mega-car { width: var(--car); }
   .mega-car { padding: 0; }
   .mega-car__img { aspect-ratio: 3 / 2; width: 100%; -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
   /* source photos have white margins: zoom in a little so the car fills its box */
@@ -65,7 +71,9 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .nav__chev { width: 12px; height: 12px; opacity: .7; }
 .site-header.is-transparent { border-color: var(--hair-light); }
 .mega { border-top-color: var(--hair); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .35); }
-.mega__tab, .ktab { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; padding: .85rem 2.4rem; }
+.mega__title, .krange__title { width: fit-content; margin: 0 auto; font-family: var(--font-head); font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; padding: .85rem 2.4rem; }
+.mega__title { background: var(--ink); color: #fff; }
+.krange__title { margin-bottom: 3.4rem; color: #000; border-bottom: 2px solid #000; }
 .mega-car__name { font-weight: 400; letter-spacing: .22em; font-size: .85rem; }
 .drop { padding: .8rem 0; }
 .drop a { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
@@ -134,10 +142,6 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .slider-dot span { height: 1px; background: rgba(255, 255, 255, .35); }
 
 /* ---------- Showroom cards: white, hairline, minimal ---------- */
-.ktabs { gap: 0; margin-bottom: 3.4rem; }
-.ktab { background: transparent; color: #6b6f76; border-bottom: 1px solid var(--hair); }
-.ktab:hover { background: transparent; color: #000; }
-.ktab.is-active { background: transparent; color: #000; border-bottom: 1px solid #000; box-shadow: inset 0 -1px 0 #000; }
 .krange__track { gap: 28px; grid-auto-columns: calc((100% - 56px) / 3); }
 .kcar { background: #fff; padding: 0 0 2.4rem; border: 1px solid var(--hair); transition: box-shadow .6s var(--ease-lux), transform .6s var(--ease-lux); }
 .kcar:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -35px rgba(0, 4, 13, .35); }
@@ -153,7 +157,7 @@ body { font-weight: 400; letter-spacing: .005em; background: #fff; }
 .krail-arrow,
 .krail-arrow:hover,
 .krail-arrow:disabled {
-  position: static; translate: none; width: auto; height: auto; padding: .6rem .2rem; border: 0; border-radius: 0;
+  position: static; transform: none; width: auto; height: auto; padding: .6rem .2rem; border: 0; border-radius: 0;
   background: none; box-shadow: none; color: var(--ink); display: grid; place-items: center;
 }
 .krail-arrow svg { display: block; transition: transform .35s var(--ease-lux); }

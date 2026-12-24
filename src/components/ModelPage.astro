@@ -80,7 +80,7 @@ const nav = [
           <div class="mslider__track">
             {s.slides.map((sl, i) => (
               <a class:list={['mslider__slide', { 'is-active': i === 0 }]} data-slide href={sl.src} data-lb={`slide-${s.id}`} data-caption={`${model.name} ${sl.caption || s.name}`}>
-                <img {...(i === 0 ? { src: sl.src } : { 'data-src': sl.src })} sizes="(max-width: 1400px) 94vw, 1320px" alt={`${model.name} ${sl.caption || s.name}`} loading={si === 0 && i === 0 ? 'eager' : 'lazy'} width="1903" height="900" />
+                <img {...(i === 0 ? { src: sl.src } : { 'data-src': sl.src })} sizes="(max-width: 1400px) 94vw, 1320px" alt={`${model.name} ${sl.caption || s.name}`} loading="lazy" width="1903" height="900" />
               </a>
             ))}
           </div>
@@ -117,7 +117,7 @@ const nav = [
     <div class="container">
       <div class="colors" data-colors data-model={model.name}>
         <div class="colors__stage" data-reveal>
-          <img src={colors.colors[0].image} alt={`${model.name} in ${colors.colors[0].name}`} data-color-image width="1600" height="800" />
+          <img src={colors.colors[0].image} alt={`${model.name} in ${colors.colors[0].name}`} data-color-image width="1600" height="800" loading="lazy" />
         </div>
         <div data-reveal style="--d:.1s">
           <h2 class="title-lg">Car Display</h2>

@@ -1,6 +1,6 @@
 ---
 import Icon from './Icon.astro';
-import { site, modelsAll, modelsNew, insideKia } from '../data/site';
+import { site, allModels, insideKia } from '../data/site';
 
 interface Props { transparent?: boolean }
 const { transparent = false } = Astro.props;
@@ -8,7 +8,7 @@ const { transparent = false } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/+$/, '');
 const path = (base && Astro.url.pathname.startsWith(base) ? Astro.url.pathname.slice(base.length) : Astro.url.pathname) || '/';
 const isActive = (href: string) => href !== '/' && path.startsWith(href);
-const showroomActive = [...modelsAll, ...modelsNew].some((m) => path.startsWith(`/${m.slug}/`));
+const showroomActive = allModels.some((m) => path.startsWith(`/${m.slug}/`));
 const insideActive = insideKia.some((l) => path.startsWith(l.href));
 
 // Kia-style split navigation: left items | centred logo | right items
@@ -37,20 +37,13 @@ const right = [
           </button>
           <div class="mega" id="mega-showroom">
             <div class="container mega__inner">
-              <div class="mega__tabs" role="tablist">
-                <button class="mega__tab is-active" role="tab" data-mega-tab="all" aria-selected="true">All Vehicles</button>
-                <button class="mega__tab" role="tab" data-mega-tab="new" aria-selected="false">New</button>
-              </div>
-              <div class="mega__panels">
-                {[['all', modelsAll], ['new', modelsNew]].map(([key, list]) => (
-                  <div class:list={['mega__panel', { 'is-active': key === 'all' }]} data-mega-panel={key as string} role="tabpanel">
-                    {(list as typeof modelsAll).map((m) => (
-                      <a class="mega-car" href={`/${m.slug}/`} title={m.name}>
-                        <span class="mega-car__img"><img src={m.thumb} sizes="240px" alt={m.name} loading="lazy" /></span>
-                        <span class="mega-car__name">{m.name}</span>
-                      </a>
-                    ))}
-                  </div>
+              <p class="mega__title">All Vehicles</p>
+              <div class="mega__panel">
+                {allModels.map((m) => (
+                  <a class="mega-car" href={`/${m.slug}/`} title={m.name}>
+                    <span class="mega-car__img"><img data-src={m.thumb} sizes="(max-width: 1099px) 50vw, 440px" alt={m.name} width="900" height="540" /></span>
+                    <span class="mega-car__name">{m.name}</span>
+                  </a>
                 ))}
               </div>
             </div>
@@ -97,6 +90,16 @@ const right = [
   const items = [...document.querySelectorAll<HTMLElement>('[data-dropdown]')];
   let timer: number | undefined;
 
+  // Menu photos load after the page itself (or as soon as the menu is opened), so they never slow the banner
+  const loadMenuImages = () =>
+    header.querySelectorAll<HTMLImageElement>('img[data-src]').forEach((im) => {
+      if (im.dataset.srcset) im.srcset = im.dataset.srcset;
+      im.src = im.dataset.src!;
+      im.removeAttribute('data-src');
+      im.removeAttribute('data-srcset');
+    });
+  if (desktop.matches) window.addEventListener('load', () => setTimeout(loadMenuImages, 1500), { once: true });
+
   const syncSolid = () =>
     header.classList.toggle('is-solid', items.some((i) => i.classList.contains('is-open')) || document.body.classList.contains('nav-open'));
   const closeAll = (except?: HTMLElement) => {
@@ -108,6 +111,7 @@ const right = [
     syncSolid();
   };
   const open = (i: HTMLElement) => {
+    loadMenuImages();
     closeAll(i);
     i.classList.add('is-open');
     i.querySelector('button')?.setAttribute('aria-expanded', 'true');
@@ -138,20 +142,6 @@ const right = [
       burger.setAttribute('aria-expanded', 'false');
       syncSolid();
     }
-  });
-
-  document.querySelectorAll<HTMLButtonElement>('[data-mega-tab]').forEach((tab) => {
-    const activate = () => {
-      document.querySelectorAll('[data-mega-tab]').forEach((t) => {
-        t.classList.toggle('is-active', t === tab);
-        t.setAttribute('aria-selected', String(t === tab));
-      });
-      document.querySelectorAll<HTMLElement>('[data-mega-panel]').forEach((p) =>
-        p.classList.toggle('is-active', p.dataset.megaPanel === tab.dataset.megaTab),
-      );
-    };
-    tab.addEventListener('click', activate);
-    tab.addEventListener('mouseenter', () => desktop.matches && activate());
   });
 
   burger.addEventListener('click', () => {

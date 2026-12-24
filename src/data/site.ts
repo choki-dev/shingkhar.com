@@ -27,11 +27,8 @@ export const site = {
   homeVideo: 'boYtpG5Ifg8',
 };
 
-/**
- * Tawk.to live chat. Dashboard > Administration > Channels > Chat Widget shows
- * a link like https://tawk.to/chat/PROPERTY_ID/WIDGET_ID
- */
-export const tawk = { propertyId: '', widgetId: '' };
+/** Sales mobile: the call button on forms dials it and Send opens a WhatsApp chat with it. */
+export const mobile = { display: '77 32 90 06', intl: '97577329006' };
 
 /** Host of the GitHub Pages copy, used for share images there. */
 export const pagesOrigin = 'https://choki-dev.github.io';
@@ -48,8 +45,6 @@ export const hours = [
 
 export type Model = (typeof models)[number];
 export const allModels = models as Model[];
-export const modelsAll = allModels.filter((m) => m.group === 'all');
-export const modelsNew = allModels.filter((m) => m.group === 'new');
 
 /** Sales offers link to their model page (the old per-offer post pages were removed). */
 export const salesModelLinks: Record<string, string> = {

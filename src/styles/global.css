@@ -187,17 +187,9 @@ table { border-collapse: collapse; width: 100%; }
   opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .3s, transform .35s var(--ease), visibility .3s;
 }
 .nav__item.is-open .mega { opacity: 1; visibility: visible; transform: none; }
-.mega__inner { display: grid; grid-template-columns: 240px 1fr; gap: 2.5rem; padding-block: 2.2rem 2.6rem; }
-.mega__tabs { display: flex; flex-direction: column; gap: .2rem; border-right: 1px solid var(--grey-2); padding-right: 1.5rem; }
-.mega__tab {
-  display: flex; justify-content: space-between; align-items: center; text-align: left; padding: .9rem 1rem;
-  font-family: var(--font-head); font-weight: 500; color: var(--muted); border-left: 3px solid transparent; transition: all .25s;
-}
-.mega__tab span { font-size: .75rem; color: var(--grey); }
-.mega__tab.is-active, .mega__tab:hover { color: var(--ink); background: var(--light); border-left-color: var(--accent); }
+.mega__inner { display: grid; grid-template-columns: 1fr; gap: 2.5rem; padding-block: 2.2rem 2.6rem; }
 .mega__more { margin-top: auto; display: inline-flex; gap: .5rem; align-items: center; padding: 1rem; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
-.mega__panel { display: none; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
-.mega__panel.is-active { display: grid; animation: fadeUp .45s var(--ease); }
+.mega__panel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
 .mega-car { display: flex; flex-direction: column; padding: 1rem; border: 1px solid transparent; transition: border-color .3s, box-shadow .3s; }
 .mega-car:hover { border-color: var(--grey-2); box-shadow: var(--shadow-sm); }
 .mega-car__img { aspect-ratio: 16 / 10; overflow: hidden; background: #fff; }
@@ -241,9 +233,6 @@ table { border-collapse: collapse; width: 100%; }
   .mega, .drop { position: static; box-shadow: none; border: 0; transform: none; display: none; opacity: 1; visibility: visible; }
   .nav__item.is-open .mega, .nav__item.is-open .drop { display: block; }
   .mega__inner { grid-template-columns: 1fr; padding: 0 var(--gutter) 1.2rem; gap: 1rem; }
-  .mega__tabs { flex-direction: row; border: 0; padding: 0; }
-  .mega__tab { flex: 1; border-left: 0; border-bottom: 3px solid transparent; justify-content: center; gap: .5rem; }
-  .mega__tab.is-active { border-bottom-color: var(--accent); }
   .mega__more { display: none; }
   .mega__panel { grid-template-columns: repeat(2, 1fr); gap: .5rem; }
   .mega-car { padding: .5rem; }
@@ -422,7 +411,7 @@ table { border-collapse: collapse; width: 100%; }
 .yt:hover img { transform: scale(1.04); opacity: 1; }
 .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .yt__play {
-  position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 88px; height: 88px; border-radius: 50%; display: grid; place-items: center;
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 88px; height: 88px; border-radius: 50%; display: grid; place-items: center;
   background: #fff; color: var(--ink); box-shadow: 0 0 0 0 rgba(255, 255, 255, .6); animation: pulse 2.2s infinite;
 }
 .yt__play .icon { margin-left: 4px; }
@@ -567,9 +556,6 @@ table { border-collapse: collapse; width: 100%; }
 .file__btn { display: inline-flex; gap: .4rem; align-items: center; font-family: var(--font-head); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--ink); color: #fff; padding: .5rem .8rem; }
 .file [data-file-name] { color: var(--muted); font-size: .9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .form__actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: .4rem; }
-.form-status { font-size: .95rem; }
-.form-status.is-success { color: #137333; }
-.form-status.is-error { color: var(--accent); }
 .hp { position: absolute !important; left: -9999px !important; }
 @media (max-width: 640px) { .form { grid-template-columns: 1fr; } }
 
@@ -589,13 +575,13 @@ table { border-collapse: collapse; width: 100%; }
 .lightbox__figure figcaption { color: #fff; font-family: var(--font-head); margin-top: 1rem; }
 .lightbox__close { position: absolute; top: 1rem; right: 1.2rem; color: #fff; font-size: 2.6rem; line-height: 1; width: 52px; height: 52px; }
 .lightbox__close:hover { color: var(--grey); }
-.lightbox__nav { position: absolute; top: 50%; translate: 0 -50%; width: 56px; height: 56px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .35); color: #fff; font-size: 2rem; line-height: 1; transition: background .3s; }
+.lightbox__nav { position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 56px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .35); color: #fff; font-size: 2rem; line-height: 1; transition: background .3s; }
 .lightbox__nav:hover { background: #fff; border-color: #fff; color: var(--ink); }
 .lightbox__nav--prev { left: 1.2rem; }
 .lightbox__nav--next { right: 1.2rem; }
 .lightbox.is-single .lightbox__nav, .lightbox.is-single .lightbox__count { display: none; }
 .lightbox__count { position: absolute; top: 1.6rem; left: 1.6rem; color: rgba(255, 255, 255, .7); font-family: var(--font-head); letter-spacing: .1em; font-size: .85rem; }
-@media (max-width: 640px) { .lightbox__nav { top: auto; bottom: 1rem; translate: none; } }
+@media (max-width: 640px) { .lightbox__nav { top: auto; bottom: 1rem; transform: none; } }
 
 /* ---------- Model pages ---------- */
 .model-hero { position: relative; background: var(--ink); color: #fff; overflow: hidden; isolation: isolate; }
@@ -726,6 +712,16 @@ table { border-collapse: collapse; width: 100%; }
 /* ---------- Mobile fixes ---------- */
 html, body { overflow-x: clip; }
 @supports not (overflow: clip) { body { overflow-x: hidden; } }
+/* Safari 14 has no aspect-ratio: keep the height of boxes whose content is positioned absolutely */
+@supports not (aspect-ratio: 1) {
+  .mslider__track { padding-top: 47.3%; }
+  .yt { height: 0; padding-top: 56.25%; }
+  .kvideo__frame { height: 0; padding-top: 42.86%; }
+  .kvideo__frame.is-playing { padding-top: 56.25%; }
+  .yt img { position: absolute; top: 0; left: 0; }
+  .prose .embed { padding-top: 56.25%; }
+  .art__body iframe { height: 50vw; max-height: 480px; }
+}
 @media (max-width: 1099px) {
   .site-header { backdrop-filter: none; background: #fff; }
   .nav { top: var(--nav-top, var(--header-h)); bottom: 0; }

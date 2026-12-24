@@ -1,14 +1,21 @@
 ---
 import Icon from './Icon.astro';
-interface Props { form: string; submit?: string; multipart?: boolean }
-const { form, submit = 'Submit', multipart = false } = Astro.props;
+import { mobile } from '../data/site';
+interface Props { form: string; subject: string; submit?: string; note?: string }
+const { form, subject, submit = 'Submit', note } = Astro.props;
 ---
-<form class="form" method="post" action="/api/form/" data-form enctype={multipart ? 'multipart/form-data' : undefined}>
+<form class="form" method="post" action="/api/form/" data-form data-whatsapp={mobile.intl} data-subject={subject}>
   <input type="hidden" name="_form" value={form} />
   <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
   <slot />
+  <p class="form__full form__note">This opens WhatsApp with your details filled in. Press send there to reach us.{note && ` ${note}`}</p>
   <div class="form__actions">
     <button class="btn" type="submit">{submit} <Icon name="arrow" size={16} /></button>
-    <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    <a class="btn btn--outline form__call" href={`tel:+${mobile.intl}`}><Icon name="phone" size={16} /> Call {mobile.display}</a>
   </div>
 </form>
+
+<style>
+  .form__call { white-space: nowrap; }
+  .form__note { margin: 0; font-size: .8rem; line-height: 1.5; color: #737373; }
+</style>

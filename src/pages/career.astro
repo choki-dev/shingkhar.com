@@ -5,7 +5,6 @@ import FormShell from '../components/FormShell.astro';
 import Field from '../components/Field.astro';
 import pages from '../data/pages.json';
 const page = pages['career'];
-const accept = '.pdf,.doc,.docx,.jpg,.jpeg,.png';
 ---
 <Base title="Careers - Kia Bhutan" description="Build your career with Kia Bhutan. See what it is like to work with us in Thimphu and apply online with your resume." image={page.banner}>
   <PageHero title="Career" image={page.banner} crumbs={[{ label: 'Career' }]} />
@@ -28,7 +27,7 @@ const accept = '.pdf,.doc,.docx,.jpg,.jpeg,.png';
           <h2 class="career2__card-title">Apply now</h2>
           <p>Contact us for the latest employment opportunities and to schedule an interview with us.</p>
         </div>
-        <FormShell form="career" submit="Apply" multipart>
+        <FormShell form="career" subject="Career application" submit="Send" note="Then attach your resume and documents in the same chat.">
           <p class="form__legend">Contact Information</p>
           <Field name="f-name" label="First Name" required />
           <Field name="l-name" label="Last Name" required />
@@ -36,10 +35,6 @@ const accept = '.pdf,.doc,.docx,.jpg,.jpeg,.png';
           <Field name="ph-no" label="Phone" type="tel" required />
           <Field name="position" label="Position Desired" required />
           <Field name="date_to_start" label="Date you can start" type="date" />
-          <p class="form__legend">Upload your resume</p>
-          <Field name="resume" label="Resume" type="file" accept={accept} full required />
-          <p class="form__legend">Upload your documents</p>
-          <Field name="documents" label="Documents" type="file" accept={accept} full />
           <Field name="message" label="Message" type="textarea" full />
         </FormShell>
       </div>

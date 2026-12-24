@@ -392,29 +392,21 @@ if (subnav) {
   );
 }
 
-/* ---------- Forms (POST to /api/form) ---------- */
+/* ---------- Forms (open WhatsApp with the details filled in) ---------- */
 document.querySelectorAll<HTMLFormElement>('form[data-form]').forEach((form) => {
-  const status = form.querySelector<HTMLElement>('[data-form-status]')!;
-  const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
-  form.addEventListener('submit', async (e) => {
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
     if (!form.reportValidity()) return;
-    btn.disabled = true;
-    status.className = 'form-status';
-    status.textContent = 'Sending…';
-    try {
-      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || !data.ok) throw new Error(data.error || 'Something went wrong. Please call us instead.');
-      form.reset();
-      status.classList.add('is-success');
-      status.textContent = data.message || 'Thank you! We will contact you shortly.';
-    } catch (err) {
-      status.classList.add('is-error');
-      status.textContent = (err as Error).message;
-    } finally {
-      btn.disabled = false;
-    }
+    // Honeypot: only bots fill this in
+    if (form.querySelector<HTMLInputElement>('[name="_gotcha"]')?.value) return;
+    const lines = [...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>('.field input, .field textarea, .field select')]
+      .filter((f) => f.value.trim())
+      .map((f) => `${f.labels?.[0]?.textContent?.replace('*', '').trim() ?? f.name}: ${f.value.trim()}`);
+    const text = [`*${form.dataset.subject}*`, ...lines].join('\n');
+    const url = `https://wa.me/${form.dataset.whatsapp}?text=${encodeURIComponent(text)}`;
+    const win = window.open(url, '_blank');
+    if (win) win.opener = null;
+    else location.href = url; // pop-up blocked
   });
 });
 

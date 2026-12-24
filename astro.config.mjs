@@ -65,6 +65,8 @@ export default defineConfig({
   site: 'https://shingkhar.com',
   base: githubPages ? BASE : '/',
   trailingSlash: 'ignore',
+  // Fetch a page when the visitor points at (or touches) its link, so it opens almost at once
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   // Support older phones. The default target writes media queries as (width<=760px), which
   // Safari before 16.4 ignores, and drops -webkit- prefixes and the 100vh fallback.
   vite: {

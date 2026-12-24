@@ -3,12 +3,8 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import InsideKia from '../components/InsideKia.astro';
 import HoursTable from '../components/HoursTable.astro';
-import { site, dealerSchema, heroSlides, modelsAll, modelsNew } from '../data/site';
+import { site, dealerSchema, heroSlides, allModels } from '../data/site';
 
-const groups = [
-  { key: 'all', label: 'All Vehicles', list: modelsAll },
-  { key: 'new', label: 'New', list: modelsNew },
-];
 const specLinks: Record<string, string> = {
   'kiabhutan-seltos': '/kia-seltos-specifications-hte/',
   sonet: '/kia-sonet-specifications-hte/',
@@ -48,42 +44,30 @@ const specLinks: Record<string, string> = {
   <section class="ksection ksection--warm" id="showroom">
     <div class="container">
       <div class="kcenter" data-reveal><h2 class="ktitle">Explore The Range</h2></div>
-      <div data-tabs>
-        <div class="ktabs" role="tablist">
-          {groups.map((g, i) => (
-            <button class:list={['ktab', { 'is-active': i === 0 }]} role="tab" data-tab={g.key}>{g.label}</button>
+      <p class="krange__title">All Vehicles</p>
+      <div class="krange" data-rail>
+        <div class="krange__track" data-rail-track>
+          {allModels.map((m) => (
+            <article class="kcar">
+              <a class="kcar__img" href={`/${m.slug}/`}><img src={m.thumb} sizes="(max-width: 700px) 80vw, 420px" alt={`Kia ${m.name}`} loading="lazy" /></a>
+              <h3 class="kcar__name">{m.name}</h3>
+              <div class="kcar__actions">
+                <a class="kbtn kbtn--grey" href={`/${m.slug}/`}>Learn More</a>
+                {specLinks[m.slug]
+                  ? <a class="kbtn kbtn--grey" href={specLinks[m.slug]}>Specification</a>
+                  : <a class="kbtn kbtn--grey" href="/contact-us/">contact us</a>}
+              </div>
+            </article>
           ))}
         </div>
-        {groups.map((g, gi) => (
-          <div class="range__panel" data-panel={g.key} role="tabpanel" hidden={gi !== 0}>
-            <div class="krange" data-rail>
-              <div class="krange__track" data-rail-track>
-                {g.list.map((m) => (
-                  <article class="kcar">
-                    <a class="kcar__img" href={`/${m.slug}/`}><img src={m.thumb} sizes="(max-width: 700px) 80vw, 420px" alt={`Kia ${m.name}`} loading="lazy" /></a>
-                    <h3 class="kcar__name">{m.name}</h3>
-                    <div class="kcar__actions">
-                      <a class="kbtn kbtn--grey" href={`/${m.slug}/`}>Learn More</a>
-                      {specLinks[m.slug]
-                        ? <a class="kbtn kbtn--grey" href={specLinks[m.slug]}>Specification</a>
-                        : <a class="kbtn kbtn--grey" href="/contact-us/">contact us</a>}
-                    </div>
-                  </article>
-                ))}
-              </div>
-              {g.list.length > 1 && (
-                <div class="krail-nav" data-rail-nav>
-                  <button class="krail-arrow krail-arrow--prev" data-rail-prev aria-label="Previous cars">
-                    <svg viewBox="0 0 56 16" width="56" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M55 8H2M9 1 2 8l7 7" /></svg>
-                  </button>
-                  <button class="krail-arrow krail-arrow--next" data-rail-next aria-label="Next cars">
-                    <svg viewBox="0 0 56 16" width="56" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 8h53M47 1l7 7-7 7" /></svg>
-                  </button>
-                </div>
-              )}
-            </div>
-          </div>
-        ))}
+        <div class="krail-nav" data-rail-nav>
+          <button class="krail-arrow krail-arrow--prev" data-rail-prev aria-label="Previous cars">
+            <svg viewBox="0 0 56 16" width="56" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M55 8H2M9 1 2 8l7 7" /></svg>
+          </button>
+          <button class="krail-arrow krail-arrow--next" data-rail-next aria-label="Next cars">
+            <svg viewBox="0 0 56 16" width="56" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 8h53M47 1l7 7-7 7" /></svg>
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -147,7 +131,6 @@ const specLinks: Record<string, string> = {
     };
     track.addEventListener('scroll', sync, { passive: true });
     window.addEventListener('resize', sync);
-    // panels inside hidden tabs have no size until shown
     new ResizeObserver(sync).observe(track);
     sync();
   });

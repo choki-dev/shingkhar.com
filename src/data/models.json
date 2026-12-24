@@ -3,7 +3,6 @@
   "slug": "sorento",
   "name": "Sorento",
   "thumb": "/images/models/sorento/thumb.webp",
-  "group": "all",
   "title": "Sorento - Kia Bhutan",
   "blocks": [
    {
@@ -450,7 +449,6 @@
   "slug": "kiabhutan-sportage",
   "name": "Sportage",
   "thumb": "/images/models/sportage/thumb.webp",
-  "group": "all",
   "title": "Sportage - Kia Bhutan",
   "blocks": [
    {
@@ -923,7 +921,6 @@
   "slug": "kiabhutan-seltos",
   "name": "Seltos",
   "thumb": "/images/models/seltos/thumb.webp",
-  "group": "all",
   "title": "Seltos - Kia Bhutan",
   "blocks": [
    {
@@ -1491,7 +1488,6 @@
   "slug": "sonet",
   "name": "Sonet",
   "thumb": "/images/models/sonet/thumb.webp",
-  "group": "all",
   "title": "Sonet - Kia Bhutan",
   "blocks": [
    {
@@ -1759,7 +1755,6 @@
   "slug": "carens",
   "name": "Carens",
   "thumb": "/images/models/carens/thumb.webp",
-  "group": "new",
   "title": "Carens - Kia Bhutan",
   "blocks": [
    {
@@ -1992,7 +1987,6 @@
   "slug": "carnival",
   "name": "Carnival",
   "thumb": "/images/models/carnival/thumb.webp",
-  "group": "new",
   "title": "Carnival - Kia Bhutan",
   "blocks": [
    {
